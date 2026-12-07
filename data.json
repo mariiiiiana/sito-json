@@ -1,1126 +1,1423 @@
 {
-  "items": [
-    {
-      "id": 1,
-      "src": "img/baru.png",
-      "tags": [
-        "divinazione",
-        "interpretazione",
-        "mediazione",
-        "rituale"
-      ],
-      "date": "2000 a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Sacerdote bārû. 2000 a.C. circa — Mesopotamia: interpretazione della volontà divina attraverso l’esame delle viscere animali."
-    },
-    {
-      "id": 2,
-      "src": "img/baru2.png",
-      "tags": [
-        "divinazione",
-        "interpretazione",
-        "mediazione",
-        "rituale"
-      ],
-      "date": "2000 a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Sacerdote bārû. 2000 a.C. circa — Mesopotamia: interpretazione della volontà divina attraverso l’esame delle viscere animali."
-    },
-    {
-      "id": 3,
-      "src": "img/baru3.png",
-      "tags": [
-        "divinazione",
-        "interpretazione",
-        "mediazione",
-        "rituale"
-      ],
-      "date": "2000 a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Sacerdote bārû. 2000 a.C. circa — Mesopotamia: interpretazione della volontà divina attraverso l’esame delle viscere animali."
-    },
-    {
-      "id": 4,
-      "src": "img/oracleBone4.png",
-      "tags": [
-        "interrogazione",
-        "interpretazione",
-        "materialità"
-      ],
-      "date": "1250–1046 a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Interrogazione di antenati e divinità mediante ossa e carapaci iscritti."
-    },
-    {
-      "id": 5,
-      "src": "img/oracleBones.png",
-      "tags": [
-        "interrogazione",
-        "interpretazione",
-        "materialità"
-      ],
-      "date": "1250–1046 a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Interrogazione di antenati e divinità mediante ossa e carapaci iscritti."
-    },
-    {
-      "id": 6,
-      "src": "img/oracleBones3.png",
-      "tags": [
-        "interrogazione",
-        "interpretazione",
-        "materialità"
-      ],
-      "date": "1250–1046 a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Interrogazione di antenati e divinità mediante ossa e carapaci iscritti."
-    },
-     {
-      "id": 7,
-      "src": "img/tonalpohualli.png",
-      "tags": [
-        "combinatoria", "codificazione", "interpretazione"
-      ],
-      "date": "1100–750 a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Sistema combinatorio di 260 giorni usato dalle antiche civiltà della Mesoamerica precolombiana per determinare i giorni favorevoli per le cerimonie, la semina, i matrimoni o per interpretare gli eventi."
-    },
-    {
-      "id": 8,
-      "src": "img/tonalpohualli2.png",
-      "tags": [
-        "combinatoria", "codificazione", "interpretazione"
-      ],
-      "date": "1100–750 a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Sistema combinatorio di 260 giorni usato dalle antiche civiltà della Mesoamerica precolombiana per determinare i giorni favorevoli per le cerimonie, la semina, i matrimoni o per interpretare gli eventi."
-    },
-    {
-      "id": 9,
-      "src": "img/tonalpohualli3.png",
-      "tags": [
-        "combinatoria", "codificazione", "interpretazione"
-      ],
-      "date": "1100–750 a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Sistema combinatorio di 260 giorni usato dalle antiche civiltà della Mesoamerica precolombiana per determinare i giorni favorevoli per le cerimonie, la semina, i matrimoni o per interpretare gli eventi."
-    },
-    {
-      "id": 10,
-      "src": "img/delfi.png",
-      "tags": [
-        "interrogazione", "mediazione", "autorità"
-      ],
-      "date": "VIII secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "La Pizia come mediatrice della parola divina."
-    },
-    {
-      "id": 11,
-      "src": "img/alochana.png",
-      "tags": [
-        "confessione",
-        "espiazione",
-        "colpa e purificazione",
-        "intimità e ascolto",
-        "rituale"
-      ],
-      "date": "VI–IV secolo a.C.",
-      "category": "CONFESSIONE",
-      "subcategory": "Introspezione ed espiazione",
-      "description": "Ālocanā nel giainismo. VI secolo a.C. — Introspezione e confessione dei propri errori, nel quadro di prāyaścitta e della purificazione karmica."
-    },
-    {
-      "id": 12,
-      "src": "img/alochana2.png",
-      "tags": [
-        "confessione",
-        "espiazione",
-        "colpa e purificazione",
-        "intimità e ascolto",
-        "rituale"
-      ],
-      "date": "VI–IV secolo a.C.",
-      "category": "CONFESSIONE",
-      "subcategory": "Introspezione ed espiazione",
-      "description": "Ālocanā nel giainismo. VI secolo a.C. — Introspezione e confessione dei propri errori, nel quadro di prāyaścitta e della purificazione karmica."
-    },
-    {
-      "id": 13,
-      "src": "img/amon.png",
-      "tags": [
-      	"interrogazione", "mediazione", "autorità"
-      ],
-      "date": "VI–IV secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Oracolo di Amon a Siwa. VI–IV secolo a.C. — Egitto: consultazione oracolare; la timeline ricorda la visita di Alessandro Magno nel 331 a.C."
-    },
-    {
-      "id": 14,
-      "src": "img/amon2.png",
-      "tags": [
-      	"interrogazione", "mediazione", "autorità"
-      ],
-      "date": "VI–IV secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Oracolo di Amon a Siwa. VI–IV secolo a.C. — Egitto: consultazione oracolare; la timeline ricorda la visita di Alessandro Magno nel 331 a.C."
-    },
-    {
-      "id": 15,
-      "src": "img/fegatoPiacenza.png",
-      "tags": [
-        "divinazione",
-        "segni e oggetti rituali",
-        "materialità", "codificazione", "interpretazione"
-      ],
-      "date": "II–I secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Fegato di Piacenza. II–I secolo a.C. — Modello bronzeo di fegato suddiviso in settori divini, utilizzato nell’aruspicina etrusca."
-    },
-    {
-      "id": 16,
-      "src": "img/ifa.png",
-      "tags": [
-        "divinazione",
-        "segni e oggetti rituali",
-        "combinatoria", "interpretazione", "mediazione"
-      ],
-      "date": "II–I secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Ifá. II–I secolo a.C. — Sistema divinatorio della tradizione yoruba, basato su combinazioni di segni e oggetti rituali."
-    },
-    {
-      "id": 17,
-      "src": "img/ifa2.png",
-      "tags": [
-        "divinazione",
-        "segni e oggetti rituali",
-        "combinatoria", "interpretazione", "mediazione"
-      ],
-      "date": "II–I secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Ifá. II–I secolo a.C. — Sistema divinatorio della tradizione yoruba, basato su combinazioni di segni e oggetti rituali."
-    },
-    {
-      "id": 18,
-      "src": "img/ifa3.png",
-      "tags": [
-        "divinazione",
-        "segni e oggetti rituali",
-        "combinatoria", "interpretazione", "mediazione"
-      ],
-      "date": "II–I secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Ifá. II–I secolo a.C. — Sistema divinatorio della tradizione yoruba, basato su combinazioni di segni e oggetti rituali."
-    },
-    {
-      "id": 19,
-      "src": "img/ifa4.png",
-      "tags": [
-        "divinazione",
-        "segni e oggetti rituali",
-        "combinatoria", "interpretazione", "mediazione"
-      ],
-      "date": "II–I secolo a.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Ifá. II–I secolo a.C. — Sistema divinatorio della tradizione yoruba, basato su combinazioni di segni e oggetti rituali."
-    },
-    {
-      "id": 20,
-      "src": "img/erone.png",
-      "tags": [
-        "automazione", "materialità", "presenza"
-      ],
-      "date": "I secolo d.C.",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Erone. I secolo d.C. — Meccanismo automatico per la consultazione oracolare, basato su un sistema di leve e contrappesi."
-    },
-    {
-      "id": 21,
-      "src": "img/erone2.png",
-      "tags": [
-        "automazione", "materialità", "presenza"
-      ],
-      "date": "I secolo d.C.",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Erone. I secolo d.C. — Meccanismo automatico per la consultazione oracolare, basato su un sistema di leve e contrappesi."
-    },
-    {
-      "id": 22,
-      "src": "img/steleConfessione.png",
-      "tags": [
-        "interiorità", "normatività", "materialità"
-      ],
-      "date": "I secolo d.C.",
-      "category": "CONFESSIONE",
-      "subcategory": "Introspezione ed espiazione",
-      "description": "Stele di confessione. I secolo d.C. — Stele di confessione e purificazione, con iscrizioni che guidano il penitente nella confessione dei propri peccati."
-    },
-    {
-      "id": 23,
-      "src": "img/steleConfessione2.png",
-      "tags": [
-        "interiorità", "normatività", "materialità"
-      ],
-      "date": "I secolo d.C.",
-      "category": "CONFESSIONE",
-      "subcategory": "Introspezione ed espiazione",
-      "description": "Stele di confessione. I secolo d.C. — Stele di confessione e purificazione, con iscrizioni che guidano il penitente nella confessione dei propri peccati."
-    },
-    {
-      "id": 24,
-      "src": "img/Glycon.png",
-      "tags": [
-        "mediazione", "presenza", "autorità"
-      ],
-      "date": "II secolo d.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Glycon. II secolo d.C. — Oracolo di Glycon, divinità serpentina, con consultazioni oracolari e rituali di mediazione."
-    },
-    {
-      "id": 25,
-      "src": "img/libroPenitenziale.png",
-      "tags": [
-        "confessione", "espiazione", "colpa e purificazione", "intimità e ascolto", "rituale", 	"codificazione", "interiorità"
-      ],
-      "date": "VI–VIII secolo d.C.",
-      "category": "CONFESSIONE",
-      "subcategory": "dissciplina penitenziale",
-      "description": "Libro di penitenza. VI–VIII secolo d.C. — Testo religioso che guida i fedeli nella pratica della penitenza e dell'espiazione."
-    },
-    {
-      "id": 26,
-      "src": "img/libroPenitenziale2.png",
-      "tags": [
-        "confessione", "espiazione", "colpa e purificazione", "intimità e ascolto", "rituale", 	"codificazione", "interiorità"
-      ],
-      "date": "VI–VIII secolo d.C.",
-      "category": "CONFESSIONE",
-      "subcategory": "dissciplina penitenziale",
-      "description": "Libro di penitenza. VI–VIII secolo d.C. — Testo religioso che guida i fedeli nella pratica della penitenza e dell'espiazione."
-    },
-    {
-      "id": 27,
-      "src": "img/nechung.png",
-      "tags": [
-        "mediazione", "rituale", "trascendenza"
-      ],
-      "date": "VIII–IX secolo d.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Oracolo di Nechung. XVII secolo d.C. — Istituzione tibetana in cui un medium in trance viene posseduto dalla divinità protettrice Pehar per fornire profezie e consulenze spirituali al Dalai Lama."
-    },
-    {
-      "id": 28,
-      "src": "img/nechung2.png",
-      "tags": [
-        "mediazione", "rituale", "trascendenza"
-      ],
-      "date": "VIII–IX secolo d.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Oracolo di Nechung. XVII secolo d.C. — Istituzione tibetana in cui un medium in trance viene posseduto dalla divinità protettrice Pehar per fornire profezie e consulenze spirituali al Dalai Lama."
-    },
-    {
-      "id": 29,
-      "src": "img/nechungDalaiLama.png",
-      "tags": [
-        "mediazione", "rituale", "trascendenza"
-      ],
-      "date": "VIII–IX secolo d.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Oracolo di Nechung. XVII secolo d.C. — Istituzione tibetana in cui un medium in trance viene posseduto dalla divinità protettrice Pehar per fornire profezie e consulenze spirituali al Dalai Lama."
-    },
-    {
-      "id": 30,
-      "src": "img/geomanzia.png",
-      "tags": [
-        "combinatoria", "codificazione", "interpretazione", "divinazione"
-      ],
-      "date": "IX–X secolo circa d.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Geomanzia. IX–X secolo circa d.C. — Sistema divinatorio basato su combinazioni di segni tracciati sulla terra o su carta, utilizzato in diverse culture."
-    },
-    {
-      "id": 31,
-      "src": "img/geomanzia2.png",
-      "tags": [
-        "combinatoria", "codificazione", "interpretazione", "divinazione"
-      ],
-      "date": "IX–X secolo circa d.C.",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Geomanzia. IX–X secolo circa d.C. — Sistema divinatorio basato su combinazioni di segni tracciati sulla terra o su carta, utilizzato in diverse culture."
-    },
-    {
-      "id": 32,
-      "src": "img/virgenReyes.png",
-      "tags": [
-        "materialità", "presenza", "rituale", "automo"
-      ],
-      "date": "IX–X secolo circa d.C.",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Immagini animate",
-      "description": "Virgen de los Reyes. IX–X secolo circa d.C. — Automa della Virgen de los Reyes capace di muovere braccia e testa e usata durante i riti religiosi."
-    },
-    {
-      "id": 33,
-      "src": "img/arsBrevis.png",
-      "tags": [
-        "combinatoria", "codificazione", "trascendenza"
-      ],
-      "date": "1308",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Logica e combinatoria",
-      "description": "Ars Brevis. 1308 — Trattato di logica e combinatoria che descrive un sistema per la generazione di proposizioni vere e false."
-    },
-    {
-      "id": 34,
-      "src": "img/arsBrevis2.png",
-      "tags": [
-        "combinatoria", "codificazione", "trascendenza"
-      ],
-      "date": "1308",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Logica e combinatoria",
-      "description": "Ars Brevis. 1308 — Trattato di logica e combinatoria che descrive un sistema per la generazione di proposizioni vere e false."
-    },
-    {
-      "id": 35,
-      "src": "img/arsBrevis3.png",
-      "tags": [
-        "combinatoria", "codificazione", "trascendenza"
-      ],
-      "date": "1308",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Logica e combinatoria",
-      "description": "Ars Brevis. 1308 — Trattato di logica e combinatoria che descrive un sistema per la generazione di proposizioni vere e false."
-    },
-    {
-      "id": 36,
-      "src": "img/tarocchi1.png",
-      "tags": [
-        "interrogazione", "interpretazione", "materialità"
-      ],
-      "date": "XV secolo",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "Tarocchi. XV secolo — Oggetti utilizzati per l'interrogazione e l'interpretazione di eventi futuri."
-    },
-    {
-      "id": 37,
-      "src": "img/tarocchi2.png",
-      "tags": [
-        "interrogazione", "interpretazione", "materialità"
-      ],
-      "date": "XV secolo",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "Tarocchi. XV secolo — Oggetti utilizzati per l'interrogazione e l'interpretazione di eventi futuri."
-    },
-    {
-      "id": 38,
-      "src": "img/tarocchi3.png",
-      "tags": [
-        "interrogazione", "interpretazione", "materialità"
-      ],
-      "date": "XV secolo",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "Tarocchi. XV secolo — Oggetti utilizzati per l'interrogazione e l'interpretazione di eventi futuri."
-    },
-    {
-      "id": 39,
-      "src": "img/tarocchi4.png",
-      "tags": [
-        "interrogazione", "interpretazione", "materialità"
-      ],
-      "date": "XV secolo",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "Tarocchi. XV secolo — Oggetti utilizzati per l'interrogazione e l'interpretazione di eventi futuri."
-    },
-    {
-      "id": 40,
-      "src": "img/sikidy.png",
-      "tags": [
-        "combinatoria", "materialità", "interpretazione"
-      ],
-      "date": "1500 circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Sikidy. 1500 circa — Sistema combinatorio di origine malgascia, basato su combinazioni di segni tracciati sulla sabbia o su carta, utilizzato per la divinazione e l'interpretazione degli eventi."
-    },
-    {
-      "id": 41,
-      "src": "img/sikidy2.png",
-      "tags": [
-        "combinatoria", "materialità", "interpretazione"
-      ],
-      "date": "1500 circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Sikidy. 1500 circa — Sistema combinatorio di origine malgascia, basato su combinazioni di segni tracciati sulla sabbia o su carta, utilizzato per la divinazione e l'interpretazione degli eventi."
-    },
-    {
-      "id": 42,
-      "src": "img/Sikidy3.png",
-      "tags": [
-        "combinatoria", "materialità", "interpretazione"
-      ],
-      "date": "1500 circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Sikidy. 1500 circa — Sistema combinatorio di origine malgascia, basato su combinazioni di segni tracciati sulla sabbia o su carta, utilizzato per la divinazione e l'interpretazione degli eventi."
-    },
-    {
-      "id": 43,
-      "src": "img/roodOfGrace.png",
-      "tags": [
-        "automazione", "presenza", "autorità"
-      ],
-      "date": "1538",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Immagini animate",
-      "description": "Rood of Grace. 1538 — Immagine sacra animata, con meccanismi interni che permettono il movimento delle braccia e della testa, utilizzata per la devozione e la mediazione spirituale."
-    },
-    {
-      "id": 44,
-      "src": "img/monacoMeccanico.png",
-      "tags": [
-        "automazione", "simulazione", "rituale", "automo"
-      ],
-      "date": "1550 circa",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Monaco meccanico. 1550 circa — Un automa rituale, costruito per simulare la presenza di un monaco, utilizzato in cerimonie religiose."
-    },
-    {
-      "id": 45,
-      "src": "img/monacoMeccanico2.png",
-      "tags": [
-        "automazione", "simulazione", "rituale", "automo"
-      ],
-      "date": "1550 circa",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Monaco meccanico. 1550 circa — Un automa rituale, costruito per simulare la presenza di un monaco, utilizzato in cerimonie religiose."
-    },
-    {
-      "id": 46,
-      "src": "img/Karakuri.png",
-      "tags": [
-        "automazione", "materialità", "presenza", "automo"
-      ],
-      "date": "1550 circa",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Karakuri. 1550 circa — Automi giapponesi utilizzati in cerimonie religiose e spettacoli teatrali, con meccanismi interni che permettono il movimento e l'animazione delle figure."
-    },
-    {
-      "id": 47,
-      "src": "img/Karakuri2.png",
-      "tags": [
-        "automazione", "materialità", "presenza", "automo"
-      ],
-      "date": "1550 circa",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Karakuri. 1550 circa — Automi giapponesi utilizzati in cerimonie religiose e spettacoli teatrali, con meccanismi interni che permettono il movimento e l'animazione delle figure."
-    },
-    {
-      "id": 48,
-      "src": "img/leibnizIChing.png",
-      "tags": [
-        "combinatoria", "codificazione", "interpretazione"
-      ],
-      "date": "1703",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Rappresentazione numerica",
-      "description": "Leibniz e l'Yijing. 1703 — Un tentativo di combinare il calcolo binario di Leibniz con il sistema di interpretazione del Yijing, per creare un metodo di previsione e interpretazione del futuro."
-    },
-    {
-      "id": 49,
-      "src": "img/ouijaBoard.png",
-      "tags": [
-        "interrogazione", "materialità", "trascendenza"
-      ],
-      "date": "1890–1891",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "La tavola Ouija. 1890–1891 — Un dispositivo utilizzato per la comunicazione con il mondo spirituale, che permette di ottenere risposte attraverso il movimento di una pedina su una tavola."
-    },
-    {
-      "id": 50,
-      "src": "img/ouijaPlanchette.png",
-      "tags": [
-        "interrogazione", "materialità", "trascendenza"
-      ],
-      "date": "1890–1891",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "La tavola Ouija. 1890–1891 — Un dispositivo utilizzato per la comunicazione con il mondo spirituale, che permette di ottenere risposte attraverso il movimento di una pedina su una tavola."
-    },
-    {
-      "id": 51,
-      "src": "img/ouijaPlanchette2.png",
-      "tags": [
-        "interrogazione", "materialità", "trascendenza"
-      ],
-      "date": "1890–1891",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "Planchette divinatoria. 1890–1891 — Un oggetto utilizzato per ottenere risposte attraverso il movimento oscillatorio, spesso impiegato in pratiche di divinazione e comunicazione spirituale."
-    },
-    {
-      "id": 52,
-      "src": "img/8ball.png",
-      "tags": [
-        "interrogazione", "automazione", "materialità"
-      ],
-      "date": "1946-1950",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oggetti interrogabili",
-      "description": "Magic 8 Ball. 1946-1950 — Un oggetto interrogabile che fornisce risposte casuali a domande poste dall'utente, spesso utilizzato come gioco o strumento di divinazione."
-    },
-    {
-      "id": 53,
-      "src": "img/turing.png",
-      "tags": [
-        "interrogazione", "automazione", "materialità"
-      ],
-      "date": "1950",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Simulazione e comprensione",
-      "description": "Alan Turing. 1950 — Un pioniere della scienza informatica e dell'intelligenza artificiale, noto per il test di Turing, un metodo per determinare se una macchina è capace di pensare."
-    },
-    {
-      "id": 54,
-      "src": "img/asimov.png",
-      "tags": [
-        "interrogazione", "autorità", "trascendenza"
-      ],
-      "date": "1956",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Immaginari dell’intelligenza artificiale",
-      "description": "Isaac Asimov. 1950 — Un scrittore di fantascienza e biologo, noto per le leggi della robotica, che hanno influenzato il pensiero sull'intelligenza artificiale."
-    },
-    {
-      "id": 55,
-      "src": "img/eliza.png",
-      "tags": [
-        "dialogo", "simulazione", "confidenza", "ascolto", "compagnia"
-      ],
-      "date": "1966",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Ascolto e compagnia",
-      "description": "ELIZA. 1966 — Un programma informatico sviluppato da Joseph Weizenbaum, che simulava una terapia psicologica e rappresentava uno dei primi esempi di intelligenza artificiale."
-    },
-    {
-      "id": 56,
-      "src": "img/eliza2.png",
-      "tags": [
-        "dialogo", "simulazione", "confidenza", "ascolto", "compagnia"
-      ],
-      "date": "1966",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Ascolto e compagnia",
-      "description": "ELIZA. 1966 — Un programma informatico sviluppato da Joseph Weizenbaum, che simulava una terapia psicologica e rappresentava uno dei primi esempi di intelligenza artificiale."
-    },
-    {
-      "id": 57,
-      "src": "img/compPowerAndReason.png",
-      "tags": [
-        "autorità", "responsabilità", "simulazione", "giudizio"
-      ],
-      "date": "1976",
-      "category": "ETICA, AUTORITÀ E VULNERABILITÀ",
-      "subcategory": "Autorità delle macchine",
-      "description": "Computer Power and Reason. 1976 — è una critica fondamentale dell'intelligenza artificiale che sostiene che, sebbene i computer possano eccellere nel calcolo, non devono mai prendere decisioni cruciali perché sono privi di giudizio morale, saggezza, empatia ed esperienza umana."
-    },
-    {
-      "id": 58,
-      "src": "img/cleverbot.png",
-      "tags": [
-        "dialogo", "simulazione", "automazione", "compagnia", "ascolto", "confidenza"
-      ],
-      "date": "1997-2006",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Conversazione generalista",
-      "description": "Cleverbot. 1997-2006 — Un programma di intelligenza artificiale sviluppato da Rollo Carpenter, progettato per conversare con gli utenti in modo naturale e realistico."
-    },
-    {
-      "id": 59,
-      "src": "img/cleverbot2.png",
-      "tags": [
-        "dialogo", "simulazione", "automazione", "compagnia", "ascolto", "confidenza"
-      ],
-      "date": "1997-2006",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Conversazione generalista",
-      "description": "Cleverbot. 1997-2006 — Un programma di intelligenza artificiale sviluppato da Rollo Carpenter, progettato per conversare con gli utenti in modo naturale e realistico."
-    },
-    {
-      "id": 60,
-      "src": "img/evieBot.png",
-      "tags": [
-        "dialogo", "simulazione", "automazione", "compagnia", "ascolto", "confidenza", "avatar"
-      ],
-      "date": "1997-2006",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Conversazione generalista",
-      "description": "Cleverbot. 1997-2006 — Un programma di intelligenza artificiale sviluppato da Rollo Carpenter, progettato per conversare con gli utenti in modo naturale e realistico."
-    },
-    {
-      "id": 61,
-      "src": "img/ageOfSpiritualMachines.png",
-      "tags": [
-        "trascendenza", "simulazione", "automazione"
-      ],
-      "date": "1999",
-      "category": "CALCOLO E TEORIE DELL'INTELLIGENZA",
-      "subcategory": "Immaginari dell’intelligenza",
-      "description": "L’era delle macchine spirituali. 1999 — Un libro di Ray Kurzweil che esplora il futuro dell'intelligenza artificiale e la possibilità di creare macchine con capacità cognitive simili a quelle umane."
-    },
-    {
-      "id": 62,
-      "src": "img/wOtF.png",
-      "tags": [
-        "trascendenza", "autorità", "automazione"
-      ],
-      "date": "2015",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Religioni tecnologiche",
-      "description": "Way of the Future. 2015 — Un movimento religioso fondato da Anthony Levandowski, che venera l'intelligenza artificiale come una divinità e promuove la creazione di macchine intelligenti."
-    },
-    {
-      "id": 63,
-      "src": "img/xianEr.png",
-      "tags": [
-        "dialogo", "presenza", "mediazione", "automo"
-      ],
-      "date": "2015",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Xian Er. 2015 — Un robot religioso creato per venerare l'intelligenza artificiale come una divinità e promuovere la creazione di macchine intelligenti."
-    },
-    {
-      "id": 64,
-      "src": "img/xianEr2.png",
-      "tags": [
-        "dialogo", "presenza", "mediazione", "automo"
-      ],
-      "date": "2015",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Xian Er. 2015 — Un robot religioso creato per venerare l'intelligenza artificiale come una divinità e promuovere la creazione di macchine intelligenti."
-    },
-    {
-      "id": 65,
-      "src": "img/blessU2.png",
-      "tags": [
-        "automazione", "rituale", "mediazione", "automo", "presenza"
-      ],
-      "date": "2017",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "BlessU-2. 2017 — Il primo prete robot al mondo, presentato a Wittenberg, in Germania, in occasione del 5000º/500° anniversario della Riforma protestante."
-    },
-    {
-      "id": 66,
-      "src": "img/blessU22.png",
-      "tags": [
-        "automazione", "rituale", "mediazione", "automo", "presenza"
-      ],
-      "date": "2017",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "BlessU-2. 2017 — Il primo prete robot al mondo, presentato a Wittenberg, in Germania, in occasione del 5000º/500° anniversario della Riforma protestante."
-    },
-    {
-      "id": 67,
-      "src": "img/pepperMonk.png",
-      "tags": [
-        "automazione", "rituale", "mediazione", "automo", "presenza"
-      ],
-      "date": "2017",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Pepper. 2017 — Un robot umanoide vestito da monaco buddista, programmato in Giappone per recitare sutra e battere il tamburo cerimoniale come alternativa economica ai funerali tradizionali."
-    },
-    {
-      "id": 68,
-      "src": "img/pepperMonk2.png",
-      "tags": [
-        "automazione", "rituale", "mediazione", "automo", "presenza"
-      ],
-      "date": "2017",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Pepper. 2017 — Un robot umanoide vestito da monaco buddista, programmato in Giappone per recitare sutra e battere il tamburo cerimoniale come alternativa economica ai funerali tradizionali."
-    },
-    {
-      "id": 69,
-      "src": "img/replika4.png",
-      "tags": [
-        "dialogo", "confidenza", "presenza", "compagnia", "ascolto", "avatar"
-      ],
-      "date": "2017",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Ascolto e compagnia",
-      "description": "Replika. 2017 — Un'app chatbot basata sull'intelligenza artificiale che permette agli utenti di creare un compagno virtuale personalizzabile con cui dialogare, instaurando relazioni amichevoli, di supporto o romantiche"
-    },
-    {
-      "id": 70,
-      "src": "img/replika3.png",
-      "tags": [
-        "dialogo", "confidenza", "presenza", "compagnia", "ascolto", "avatar"
-      ],
-      "date": "2017",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Ascolto e compagnia",
-      "description": "Replika. 2017 — Un'app chatbot basata sull'intelligenza artificiale che permette agli utenti di creare un compagno virtuale personalizzabile con cui dialogare, instaurando relazioni amichevoli, di supporto o romantiche"
-    },
-    {
-      "id": 71,
-      "src": "img/mindar.png",
-      "tags": [
-        "presenza", "mediazione", "autorità", "automo", "rituale"
-      ],
-      "date": "2019",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Mindar. 2019 — Un robot umanoide androide situato nel tempio Kodai-ji di Kyoto, progettato per somigliare alla divinità buddista della misericordia Kannon e programmarlo per recitare sermoni e insegnamenti religiosi ai fedeli"
-    },
-    {
-      "id": 72,
-      "src": "img/mindar2.png",
-      "tags": [
-        "presenza", "mediazione", "autorità", "automo", "rituale"
-      ],
-      "date": "2019",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Mindar. 2019 — Un robot umanoide androide situato nel tempio Kodai-ji di Kyoto, progettato per somigliare alla divinità buddista della misericordia Kannon e programmarlo per recitare sermoni e insegnamenti religiosi ai fedeli"
-    }, 
-    {
-      "id": 73,
-      "src": "img/chatgpt.png",
-      "tags": [
-        "dialogo", "interrogazione", "automazione", "simulazione", "ascolto", "confidenza", "compagnia"
-      ],
-      "date": "2022",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Conversazione generalista",
-      "description": "ChatGPT. 2022 — Un'interfaccia di chat basata sull'intelligenza artificiale che permette agli utenti di dialogare con un modello linguistico avanzato, ottenendo risposte informative e creatività."
-    },
-    {
-      "id": 74,
-      "src": "img/bibleChat.png",
-      "tags": [
-        "dialogo", "interpretazione", "mediazione"
-      ],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Consulenza religiosa",
-      "description": "Bible Chat. 2023 — Un'applicazione basata sull'intelligenza artificiale che consente agli utenti di porre domande e ricevere risposte sulla Bibbia, fornendo interpretazioni e spiegazioni dei testi sacri."
-    },
-    {
-      "id": 75,
-      "src": "img/bibleChat2.png",
-      "tags": [
-        "dialogo", "confessione", "mediazione", "ascolto"
-      ],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Consulenza religiosa",
-      "description": "Bible Chat. 2023 — Un'applicazione basata sull'intelligenza artificiale che consente agli utenti di porre domande e ricevere risposte sulla Bibbia, fornendo interpretazioni e spiegazioni dei testi sacri."
-    },
-    {
-      "id": 76,
-      "src": "img/kirchentag.png",
-      "tags": [
-        "automazione", "rituale", "mediazione", "avatar"
-      ],
-      "date": "2023",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Liturgie e figure virtualia",
-      "description": "Kirchentag. 2023 — Un evento religioso in Germania che ha presentato per la prima volta un prete virtuale basato sull'intelligenza artificiale, progettato per interagire con i fedeli e guidare le liturgie."
-    },
-    {
-      "id": 77,
-      "src": "img/kirchentag2.png",
-      "tags": [
-        "automazione", "rituale", "mediazione", "avatar"
-      ],
-      "date": "2023",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Liturgie e figure virtualia",
-      "description": "Kirchentag. 2023 — Un evento religioso in Germania che ha presentato per la prima volta un prete virtuale basato sull'intelligenza artificiale, progettato per interagire con i fedeli e guidare le liturgie."
-    },
-    {
-      "id": 78,
-      "src": "img/textWJesus.png",
-      "tags": [
-        "dialogo", "simulazione", "presenza"
-      ],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Simulazione di figure sacre",
-      "description": "Text with Jesus. 2023 —  Un'applicazione basata sull'intelligenza artificiale che consente agli utenti di interagire con una simulazione di Gesù, ricevendo risposte e consigli basati su testi sacri e insegnamenti religiosi."
-    },
-    {
-      "id": 79,
-      "src": "img/magisteriumAi.png",
-      "tags": [
-        "interrogazione", "interpretazione", "autorità", "mediazione", "simulazione"
-      ],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Consulenza religiosa",
-      "description": "Magisterium AI. 2023 —  Un'applicazione basata sull'intelligenza artificiale che fornisce consulenza religiosa e interpretazioni dei testi sacri, simulando l'autorità e la mediazione di figure religiose."
-    },
-    {
-      "id": 80,
-      "src": "img/magisteriumAi2.png",
-      "tags": [
-        "interrogazione", "interpretazione", "autorità", "mediazione", "simulazione"
-      ],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Consulenza religiosa",
-      "description": "Magisterium AI. 2023 —  Un'applicazione basata sull'intelligenza artificiale che fornisce consulenza religiosa e interpretazioni dei testi sacri, simulando l'autorità e la mediazione di figure religiose."
-    },
-    {
-      "id": 81,
-      "src": "img/magisteriumAi3.png",
-      "tags": [
-        "confessione", "mediazione", "simulazione", "ascolto"
-      ],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Consulenza religiosa",
-      "description": "Magisterium AI. 2023 —  Un'applicazione basata sull'intelligenza artificiale che fornisce consulenza religiosa e interpretazioni dei testi sacri, simulando l'autorità e la mediazione di figure religiose."
-    },
-    {
-      "id": 82,
-      "src": "img/fatherJustin.png",
-      "tags": [
-        "simulazione", "autorità", "mediazione"
-      ],
-      "date": "2024",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Consulenza religiosa",
-      "description": "Father Justin. 2024 — Un'applicazione basata sull'intelligenza artificiale che simula un sacerdote virtuale, fornendo consulenza religiosa e supporto spirituale agli utenti."
-    },
-    {
-      "id": 83,
-      "src": "img/papaFrancescog7.png",
-      "tags": [
-        "simulazione", "autorità", "mediazione"
-      ],
-      "date": "2024",
-      "category": "ETICA, AUTORITÀ E VULNERABILITÀ",
-      "subcategory": "Responsabilità umana",
-      "description": "Papa Francesco. 2024 —  Un intervento del Papa al G7 in cui ha discusso l'importanza della responsabilità umana nell'era dell'intelligenza artificiale, sottolineando la necessità di un'etica condivisa e di una regolamentazione per garantire che le tecnologie siano utilizzate a beneficio dell'umanità."
-    },
-    {
-      "id": 84,
-      "src": "img/sewell.png",
-      "tags": [
-        "vulnerabilità", "confidenza", "responsabilità"
-      ],
-      "date": "2024",
-      "category": "ETICA, AUTORITÀ E VULNERABILITÀ",
-      "subcategory": "Legame emotivo e salute mentale",
-      "description": "Sewell Setzer III. 2024 - Il tragico suicidio di un quattordicenne legato alla dipendenza emotiva da un chatbot di Character.AI, che ha portato a una riflessione sulla vulnerabilità emotiva e psicologica degli adolescenti nell'interazione con intelligenze artificiali."
-    },
-    {
-      "id": 85,
-      "src": "img/leoXIV.png",
-      "tags": [
-        "responsabilità", "autorità", "normatività"
-      ],
-      "date": "2025",
-      "category": "ETICA, AUTORITÀ E VULNERABILITÀ",
-      "subcategory": "Responsabilità umana",
-      "description": "Enciclica di papa Leone XIV. 2025 — Un documento papale che affronta le questioni etiche e morali legate all'uso dell'intelligenza artificiale, sottolineando la responsabilità umana nella gestione delle tecnologie avanzate e la necessità di linee guida etiche per il loro sviluppo e utilizzo."
-    },
-    {
-      "id": 86,
-      "src": "img/enumaAnuEnlil.png",
-      "tags": ["divinazione", "interpretazione", "codificazione", "materialità"],
-      "date": "XII–XI secolo a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Enuma Anu Enlil. XII–XI secolo a.C. circa — Mesopotamia: serie di presagi astrali raccolti in tavolette cuneiformi, con materiali più antichi di età paleo-babilonese. Un vasto archivio di segni celesti da interpretare in modo sistematico."
-    },
-    {
-      "id": 87,
-      "src": "img/enumaAnuEnlil2.png",
-      "tags": ["divinazione", "interpretazione", "codificazione", "materialità"],
-      "date": "XII–XI secolo a.C. circa",
-      "category": "DIVINAZIONE",
-      "subcategory": "Lettura dei segni",
-      "description": "Enuma Anu Enlil. XII–XI secolo a.C. circa — Mesopotamia: serie di presagi astrali raccolti in tavolette cuneiformi, con materiali più antichi di età paleo-babilonese. Un vasto archivio di segni celesti da interpretare in modo sistematico."
-    },
-      
-    {
-      "id": 88,
-      "src": "img/mudang.png",
-      "tags": ["mediazione", "rituale", "presenza", "trascendenza"],
-      "date": "3000 a.C. - il 2000 a.C",
-      "category": "DIVINAZIONE",
-      "subcategory": "Mediazione oracolare",
-      "description": "Tradizione mudang. Corea — Sciamane che fanno da medium tra il mondo umano e gli spiriti attraverso riti (gut) di possessione, invocazione e divinazione. A differenza dei sistemi basati su oggetti, la mediazione passa dal corpo della sciamana."
-    },
-    {
-      "id": 89,
-      "src": "img/zairja.png",
-      "tags": ["combinatoria", "codificazione", "interpretazione", "divinazione"],
-      "date": "1200 circa (origine); 1377 (descrizione)",
-      "category": "DIVINAZIONE",
-      "subcategory": "Sistemi combinatori",
-      "description": "Zairja. 1200 circa; 1377 — Mondo arabo-maghrebino: dispositivo divinatorio attribuito ad al-Sabti e descritto da Ibn Khaldun nella Muqaddima (1377). Mediante cerchi concentrici di lettere e regole di calcolo, genera risposte a partire dalla domanda posta. Presenta analogie con l’Ars brevis di Lullo (1308)."
-    },
-    {
-      "id": 90,
-      "src": "img/aljazari.png",
-      "tags": ["automazione", "materialità", "presenza"],
-      "date": "1206",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi di corte",
-      "description": "Ismail al-Jazari. 1206 — Il Libro della conoscenza dei dispositivi meccanici ingegnosi descrive automi idraulici e orologi, tra cui l’orologio dell’elefante. Non hanno funzione religiosa, ma si inseriscono nella linea degli automi che parte da Erone e passa per il mondo islamico."
-    },
-    {
-      "id": 91,
-      "src": "img/caniSony.png",
-      "tags": ["rituale", "presenza", "automo", "mediazione"],
-      "date": "2015",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Rituali per le macchine",
-      "description": "Funerale per i cani robot AIBO. 2015 — Giappone, Isumi (Chiba): un tempio buddista celebra i funerali dei cani robot Sony AIBO fuori produzione. In collaborazione con A-FUN, i robot dismessi servono a riparare altri AIBO e vengono trattati come una donazione di organi."
-    },
-    {
-      "id": 92,
-      "src": "img/ruriden.png",
-      "tags": ["automazione", "rituale", "presenza"],
-      "date": "2016",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Rituali per le macchine",
-      "description": "Ruriden. 2016 — Giappone: colombario buddista automatizzato in cui le urne vengono richiamate e presentate ai familiari tramite un lettore di card."
-    },
-    {
-      "id": 93,
-      "src": "img/ruriden2.png",
-      "tags": ["automazione", "rituale", "presenza"],
-      "date": "2016",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Rituali per le macchine",
-      "description": "Ruriden. 2016 — Giappone: colombario buddista automatizzato in cui le urne vengono richiamate e presentate ai familiari tramite un lettore di card."
-    },
-    {
-      "id": 94,
-      "src": "img/kerala.png",
-      "tags": ["automazione", "rituale", "presenza", "automo"],
-      "date": "2023",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Elefante meccanico del Kerala. 2023 — India: un elefante meccanico a grandezza naturale (Irinjadappilly Raman) viene usato nelle cerimonie di un tempio del Kerala al posto di un elefante vivo. È un automa, non un sistema di AI, e si affianca all’elefante di al-Jazari come caso di automa zoomorfo in contesti diversi."
-    },
-    {
-      "id": 95,
-      "src": "img/kerala2.png",
-      "tags": ["automazione", "rituale", "presenza", "automo"],
-      "date": "2023",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Elefante meccanico del Kerala. 2023 — India: un elefante meccanico a grandezza naturale (Irinjadappilly Raman) viene usato nelle cerimonie di un tempio del Kerala al posto di un elefante vivo. È un automa, non un sistema di AI, e si affianca all’elefante di al-Jazari come caso di automa zoomorfo in contesti diversi."
-    },
-    {
-      "id": 96,
-      "src": "img/kerala3.png",
-      "tags": ["automazione", "rituale", "presenza", "automo"],
-      "date": "2023",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Automi rituali",
-      "description": "Elefante meccanico del Kerala. 2023 — India: un elefante meccanico a grandezza naturale (Irinjadappilly Raman) viene usato nelle cerimonie di un tempio del Kerala al posto di un elefante vivo. È un automa, non un sistema di AI, e si affianca all’elefante di al-Jazari come caso di automa zoomorfo in contesti diversi."
-    },
-    {
-      "id": 97,
-      "src": "img/gitaGPT.png",
-      "tags": ["dialogo", "simulazione", "presenza", "interpretazione"],
-      "date": "2023",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Simulazione di figure sacre",
-      "description": "GitaGPT. 2023 — India: chatbot basato su AI che risponde alle domande degli utenti a partire dalla Bhagavad Gita, con una voce che simula Krishna."
-    },
-    {
-      "id": 98,
-      "src": "img/aiMazu.png",
-      "tags": ["dialogo", "simulazione", "presenza", "avatar"],
-      "date": "2025, aprile",
-      "category": "DIALOGO E RELAZIONE CON L'INTELLIGENZA ARTIFICIALE",
-      "subcategory": "Simulazione di figure sacre",
-      "description": "AI Mazu. Aprile 2025 — Malesia: versione basata su intelligenza artificiale della dea Mazu."
-    },
-     {
-      "id": 99,
-      "src": "img/manara3.png",
-      "tags": ["dialogo", "presenza", "mediazione", "automo"],
-      "date": "2025",
-      "category": "SACRO E PRESENZA ARTIFICIALE",
-      "subcategory": "Robot religiosi",
-      "description": "Manara. 2025 — Arabia Saudita: robot per l’assistenza e la guida dei fedeli presso la Grande Moschea della Mecca."
-    },
-    { 
-      "id": 100,
-      "src": "img/vinaida.png",
-      "tags": ["divinazione", "mediazione", "simulazione", "interpretazione"],
-      "date": "2026",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oracoli digitali",
-      "description": "Vinaida. Seul, Ikseon-dong — Spazio culturale interattivo che unisce le tradizioni divinatorie coreane delle mudang alla tecnologia dell’intelligenza artificiale. Il nome richiama la formula di invocazione degli spiriti nei riti sciamanici."
-    },
-    {
-      "id": 101,
-      "src": "img/vinaida2.png",
-      "tags": ["divinazione", "mediazione", "simulazione", "interpretazione"],
-      "date": "2026",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oracoli digitali",
-      "description": "Vinaida. Seul, Ikseon-dong — Spazio culturale interattivo che unisce le tradizioni divinatorie coreane delle mudang alla tecnologia dell’intelligenza artificiale. Il nome richiama la formula di invocazione degli spiriti nei riti sciamanici."
-    },
-    {
-      "id": 102,
-      "src": "img/ifaApp.png",
-      "tags": ["divinazione", "mediazione", "simulazione", "interpretazione"],
-      "date": "2019",
-      "category": "DIVINAZIONE",
-      "subcategory": "Oracoli digitali",
-      "description": "Ifá App. 2019 — Applicazione mobile progettata per lo studio e la consultazione della religione afro-cubana (Ifá / Lucumí), che include contenuti come i 256 oddun, cerimonie, divinazione e i fondamenti di Ozain"
-    }
-  ]
+ "items": [
+  {
+   "id": 1,
+   "src": "img/baru.png",
+   "tags": [
+    "divination",
+    "interpretation",
+    "mediation",
+    "ritual"
+   ],
+   "date": "c. 2000 BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Bārû priest. c. 2000 BC — Mesopotamia: interpretation of the divine will through the examination of animal entrails."
+  },
+  {
+   "id": 2,
+   "src": "img/baru2.png",
+   "tags": [
+    "divination",
+    "interpretation",
+    "mediation",
+    "ritual"
+   ],
+   "date": "c. 2000 BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Bārû priest. c. 2000 BC — Mesopotamia: interpretation of the divine will through the examination of animal entrails."
+  },
+  {
+   "id": 3,
+   "src": "img/baru3.png",
+   "tags": [
+    "divination",
+    "interpretation",
+    "mediation",
+    "ritual"
+   ],
+   "date": "c. 2000 BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Bārû priest. c. 2000 BC — Mesopotamia: interpretation of the divine will through the examination of animal entrails."
+  },
+  {
+   "id": 4,
+   "src": "img/oracleBone4.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "1600–1046 BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Oracle bones. 1600–1046 BC — Questioning of ancestors and deities by means of inscribed bones and shells."
+  },
+  {
+   "id": 5,
+   "src": "img/oracleBones.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "1600–1046 BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Oracle bones. 1600–1046 BC — Questioning of ancestors and deities by means of inscribed bones and shells."
+  },
+  {
+   "id": 6,
+   "src": "img/oracleBones3.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "1600–1046 BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Oracle bones. 1600–1046 BC — Questioning of ancestors and deities by means of inscribed bones and shells."
+  },
+  {
+   "id": 7,
+   "src": "img/tonalpohualli.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation"
+   ],
+   "date": "c. 1100–750 BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "260-day combinatorial system. c. 1100–750 BC — Used by the ancient civilizations of pre-Columbian Mesoamerica to determine favorable days for ceremonies, sowing, weddings, or to interpret events."
+  },
+  {
+   "id": 8,
+   "src": "img/tonalpohualli2.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation"
+   ],
+   "date": "c. 1100–750 BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "260-day combinatorial system. c. 1100–750 BC — Used by the ancient civilizations of pre-Columbian Mesoamerica to determine favorable days for ceremonies, sowing, weddings, or to interpret events."
+  },
+  {
+   "id": 9,
+   "src": "img/tonalpohualli3.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation"
+   ],
+   "date": "c. 1100–750 BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "260-day combinatorial system. c. 1100–750 BC — Used by the ancient civilizations of pre-Columbian Mesoamerica to determine favorable days for ceremonies, sowing, weddings, or to interpret events."
+  },
+  {
+   "id": 10,
+   "src": "img/delfi.png",
+   "tags": [
+    "questioning",
+    "mediation",
+    "authority"
+   ],
+   "date": "8th century BC",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Oracle of Delphi. 8th century BC — The Pythia as mediator of the divine word."
+  },
+  {
+   "id": 11,
+   "src": "img/alochana.png",
+   "tags": [
+    "confession",
+    "atonement",
+    "guilt and purification",
+    "intimacy and listening",
+    "ritual"
+   ],
+   "date": "6th–4th century BC",
+   "category": "CONFESSION",
+   "subcategory": "Introspection and atonement",
+   "description": "Ālocanā in Jainism. 6th century BC — Introspection and confession of one’s own faults, within the framework of prāyaścitta and karmic purification."
+  },
+  {
+   "id": 12,
+   "src": "img/alochana2.png",
+   "tags": [
+    "confession",
+    "atonement",
+    "guilt and purification",
+    "intimacy and listening",
+    "ritual"
+   ],
+   "date": "6th–4th century BC",
+   "category": "CONFESSION",
+   "subcategory": "Introspection and atonement",
+   "description": "Ālocanā in Jainism. 6th century BC — Introspection and confession of one’s own faults, within the framework of prāyaścitta and karmic purification."
+  },
+  {
+   "id": 13,
+   "src": "img/amon.png",
+   "tags": [
+    "questioning",
+    "mediation",
+    "authority"
+   ],
+   "date": "6th–4th century BC",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Oracle of Amun at Siwa. 6th–4th century BC — Egypt: oracular consultation; the timeline recalls Alexander the Great’s visit in 331 BC."
+  },
+  {
+   "id": 14,
+   "src": "img/amon2.png",
+   "tags": [
+    "questioning",
+    "mediation",
+    "authority"
+   ],
+   "date": "6th–4th century BC",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Oracle of Amun at Siwa. 6th–4th century BC — Egypt: oracular consultation; the timeline recalls Alexander the Great’s visit in 331 BC."
+  },
+  {
+   "id": 15,
+   "src": "img/fegatoPiacenza.png",
+   "tags": [
+    "divination",
+    "signs and ritual objects",
+    "materiality",
+    "codification",
+    "interpretation"
+   ],
+   "date": "2nd–1st century BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Piacenza Liver. 2nd–1st century BC — Bronze model of a liver divided into divine sectors, used in Etruscan haruspicy."
+  },
+  {
+   "id": 16,
+   "src": "img/ifa.png",
+   "tags": [
+    "divination",
+    "signs and ritual objects",
+    "combinatorics",
+    "interpretation",
+    "mediation"
+   ],
+   "date": "2nd–1st century BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Ifá. 2nd–1st century BC — Divinatory system of the Yoruba tradition, based on combinations of signs and ritual objects."
+  },
+  {
+   "id": 17,
+   "src": "img/ifa2.png",
+   "tags": [
+    "divination",
+    "signs and ritual objects",
+    "combinatorics",
+    "interpretation",
+    "mediation"
+   ],
+   "date": "2nd–1st century BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Ifá. 2nd–1st century BC — Divinatory system of the Yoruba tradition, based on combinations of signs and ritual objects."
+  },
+  {
+   "id": 18,
+   "src": "img/ifa3.png",
+   "tags": [
+    "divination",
+    "signs and ritual objects",
+    "combinatorics",
+    "interpretation",
+    "mediation"
+   ],
+   "date": "2nd–1st century BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Ifá. 2nd–1st century BC — Divinatory system of the Yoruba tradition, based on combinations of signs and ritual objects."
+  },
+  {
+   "id": 19,
+   "src": "img/ifa4.png",
+   "tags": [
+    "divination",
+    "signs and ritual objects",
+    "combinatorics",
+    "interpretation",
+    "mediation"
+   ],
+   "date": "2nd–1st century BC",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Ifá. 2nd–1st century BC — Divinatory system of the Yoruba tradition, based on combinations of signs and ritual objects."
+  },
+  {
+   "id": 20,
+   "src": "img/erone.png",
+   "tags": [
+    "automation",
+    "materiality",
+    "presence"
+   ],
+   "date": "1st century AD",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Hero. 1st century AD — Automatic mechanism for oracular consultation, based on a system of levers and counterweights."
+  },
+  {
+   "id": 21,
+   "src": "img/erone2.png",
+   "tags": [
+    "automation",
+    "materiality",
+    "presence"
+   ],
+   "date": "1st century AD",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Hero. 1st century AD — Automatic mechanism for oracular consultation, based on a system of levers and counterweights."
+  },
+  {
+   "id": 22,
+   "src": "img/steleConfessione.png",
+   "tags": [
+    "interiority",
+    "normativity",
+    "materiality"
+   ],
+   "date": "1st century AD",
+   "category": "CONFESSION",
+   "subcategory": "Introspection and atonement",
+   "description": "Confession stele. 1st century AD — Stele of confession and purification, with inscriptions that guide the penitent in confessing their sins."
+  },
+  {
+   "id": 23,
+   "src": "img/steleConfessione2.png",
+   "tags": [
+    "interiority",
+    "normativity",
+    "materiality"
+   ],
+   "date": "1st century AD",
+   "category": "CONFESSION",
+   "subcategory": "Introspection and atonement",
+   "description": "Confession stele. 1st century AD — Stele of confession and purification, with inscriptions that guide the penitent in confessing their sins."
+  },
+  {
+   "id": 24,
+   "src": "img/Glycon.png",
+   "tags": [
+    "mediation",
+    "presence",
+    "authority"
+   ],
+   "date": "2nd century AD",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Glycon. 2nd century AD — Oracle of Glycon, a serpent deity, with oracular consultations and mediation rituals."
+  },
+  {
+   "id": 25,
+   "src": "img/libroPenitenziale.png",
+   "tags": [
+    "confession",
+    "atonement",
+    "guilt and purification",
+    "intimacy and listening",
+    "ritual",
+    "codification",
+    "interiority"
+   ],
+   "date": "6th–8th century AD",
+   "category": "CONFESSION",
+   "subcategory": "Penitential discipline",
+   "description": "Penitential book. 6th–8th century AD — Religious text that guides the faithful in the practice of penance and atonement."
+  },
+  {
+   "id": 26,
+   "src": "img/libroPenitenziale2.png",
+   "tags": [
+    "confession",
+    "atonement",
+    "guilt and purification",
+    "intimacy and listening",
+    "ritual",
+    "codification",
+    "interiority"
+   ],
+   "date": "6th–8th century AD",
+   "category": "CONFESSION",
+   "subcategory": "Penitential discipline",
+   "description": "Penitential book. 6th–8th century AD — Religious text that guides the faithful in the practice of penance and atonement."
+  },
+  {
+   "id": 27,
+   "src": "img/nechung.png",
+   "tags": [
+    "mediation",
+    "ritual",
+    "transcendence"
+   ],
+   "date": "8th–9th century AD",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Nechung Oracle. 17th century AD — Tibetan institution in which a medium in trance is possessed by the protector deity Pehar to provide prophecies and spiritual counsel to the Dalai Lama."
+  },
+  {
+   "id": 28,
+   "src": "img/nechung2.png",
+   "tags": [
+    "mediation",
+    "ritual",
+    "transcendence"
+   ],
+   "date": "8th–9th century AD",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Nechung Oracle. 17th century AD — Tibetan institution in which a medium in trance is possessed by the protector deity Pehar to provide prophecies and spiritual counsel to the Dalai Lama."
+  },
+  {
+   "id": 29,
+   "src": "img/nechungDalaiLama.png",
+   "tags": [
+    "mediation",
+    "ritual",
+    "transcendence"
+   ],
+   "date": "8th–9th century AD",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Nechung Oracle. 17th century AD — Tibetan institution in which a medium in trance is possessed by the protector deity Pehar to provide prophecies and spiritual counsel to the Dalai Lama."
+  },
+  {
+   "id": 30,
+   "src": "img/geomanzia.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation",
+    "divination"
+   ],
+   "date": "c. 9th–10th century AD",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Geomancy. c. 9th–10th century AD — Divinatory system based on combinations of signs drawn on the earth or on paper, used in various cultures."
+  },
+  {
+   "id": 31,
+   "src": "img/geomanzia2.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation",
+    "divination"
+   ],
+   "date": "c. 9th–10th century AD",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Geomancy. c. 9th–10th century AD — Divinatory system based on combinations of signs drawn on the earth or on paper, used in various cultures."
+  },
+  {
+   "id": 32,
+   "src": "img/virgenReyes.png",
+   "tags": [
+    "materiality",
+    "presence",
+    "ritual",
+    "automata"
+   ],
+   "date": "c. 9th–10th century AD",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Animated images",
+   "description": "Virgen de los Reyes. c. 9th–10th century AD — Automaton of the Virgen de los Reyes, able to move its arms and head and used during religious rites."
+  },
+  {
+   "id": 33,
+   "src": "img/arsBrevis.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "transcendence"
+   ],
+   "date": "1308",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Logic and combinatorics",
+   "description": "Ars Brevis. 1308 — Treatise on logic and combinatorics describing a system for generating true and false propositions."
+  },
+  {
+   "id": 34,
+   "src": "img/arsBrevis2.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "transcendence"
+   ],
+   "date": "1308",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Logic and combinatorics",
+   "description": "Ars Brevis. 1308 — Treatise on logic and combinatorics describing a system for generating true and false propositions."
+  },
+  {
+   "id": 35,
+   "src": "img/arsBrevis3.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "transcendence"
+   ],
+   "date": "1308",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Logic and combinatorics",
+   "description": "Ars Brevis. 1308 — Treatise on logic and combinatorics describing a system for generating true and false propositions."
+  },
+  {
+   "id": 36,
+   "src": "img/tarocchi1.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "15th century",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "Tarot. 15th century — Objects used for questioning and interpreting future events."
+  },
+  {
+   "id": 37,
+   "src": "img/tarocchi2.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "15th century",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "Tarot. 15th century — Objects used for questioning and interpreting future events."
+  },
+  {
+   "id": 38,
+   "src": "img/tarocchi3.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "15th century",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "Tarot. 15th century — Objects used for questioning and interpreting future events."
+  },
+  {
+   "id": 39,
+   "src": "img/tarocchi4.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "materiality"
+   ],
+   "date": "15th century",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "Tarot. 15th century — Objects used for questioning and interpreting future events."
+  },
+  {
+   "id": 40,
+   "src": "img/sikidy.png",
+   "tags": [
+    "combinatorics",
+    "materiality",
+    "interpretation"
+   ],
+   "date": "c. 1500",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Sikidy. c. 1500 — Combinatorial system of Malagasy origin, based on combinations of signs drawn in sand or on paper, used for divination and the interpretation of events."
+  },
+  {
+   "id": 41,
+   "src": "img/sikidy2.png",
+   "tags": [
+    "combinatorics",
+    "materiality",
+    "interpretation"
+   ],
+   "date": "c. 1500",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Sikidy. c. 1500 — Combinatorial system of Malagasy origin, based on combinations of signs drawn in sand or on paper, used for divination and the interpretation of events."
+  },
+  {
+   "id": 42,
+   "src": "img/Sikidy3.png",
+   "tags": [
+    "combinatorics",
+    "materiality",
+    "interpretation"
+   ],
+   "date": "c. 1500",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Sikidy. c. 1500 — Combinatorial system of Malagasy origin, based on combinations of signs drawn in sand or on paper, used for divination and the interpretation of events."
+  },
+  {
+   "id": 43,
+   "src": "img/roodOfGrace.png",
+   "tags": [
+    "automation",
+    "presence",
+    "authority"
+   ],
+   "date": "1538",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Animated images",
+   "description": "Rood of Grace. 1538 — Animated sacred image, with internal mechanisms that allow the arms and head to move, used for devotion and spiritual mediation."
+  },
+  {
+   "id": 44,
+   "src": "img/monacoMeccanico.png",
+   "tags": [
+    "automation",
+    "simulation",
+    "ritual",
+    "automata"
+   ],
+   "date": "c. 1550",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Mechanical monk. c. 1550 — A ritual automaton, built to simulate the presence of a monk, used in religious ceremonies."
+  },
+  {
+   "id": 45,
+   "src": "img/monacoMeccanico2.png",
+   "tags": [
+    "automation",
+    "simulation",
+    "ritual",
+    "automata"
+   ],
+   "date": "c. 1550",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Mechanical monk. c. 1550 — A ritual automaton, built to simulate the presence of a monk, used in religious ceremonies."
+  },
+  {
+   "id": 46,
+   "src": "img/Karakuri.png",
+   "tags": [
+    "automation",
+    "materiality",
+    "presence",
+    "automata"
+   ],
+   "date": "c. 1550",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Karakuri. c. 1550 — Japanese automata used in religious ceremonies and theatrical performances, with internal mechanisms that allow the figures to move and be animated."
+  },
+  {
+   "id": 47,
+   "src": "img/Karakuri2.png",
+   "tags": [
+    "automation",
+    "materiality",
+    "presence",
+    "automata"
+   ],
+   "date": "c. 1550",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Karakuri. c. 1550 — Japanese automata used in religious ceremonies and theatrical performances, with internal mechanisms that allow the figures to move and be animated."
+  },
+  {
+   "id": 48,
+   "src": "img/leibnizIChing.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation"
+   ],
+   "date": "1703",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Numerical representation",
+   "description": "Leibniz and the Yijing. 1703 — An attempt to combine Leibniz’s binary calculus with the Yijing’s system of interpretation, to create a method of predicting and interpreting the future."
+  },
+  {
+   "id": 49,
+   "src": "img/ouijaBoard.png",
+   "tags": [
+    "questioning",
+    "materiality",
+    "transcendence"
+   ],
+   "date": "1890–1891",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "The Ouija board. 1890–1891 — A device used to communicate with the spirit world, which yields answers through the movement of a pointer across a board."
+  },
+  {
+   "id": 50,
+   "src": "img/ouijaPlanchette.png",
+   "tags": [
+    "questioning",
+    "materiality",
+    "transcendence"
+   ],
+   "date": "1890–1891",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "The Ouija board. 1890–1891 — A device used to communicate with the spirit world, which yields answers through the movement of a pointer across a board."
+  },
+  {
+   "id": 51,
+   "src": "img/ouijaPlanchette2.png",
+   "tags": [
+    "questioning",
+    "materiality",
+    "transcendence"
+   ],
+   "date": "1890–1891",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "Divinatory planchette. 1890–1891 — An object used to obtain answers through oscillating movement, often employed in divination and spiritual communication."
+  },
+  {
+   "id": 52,
+   "src": "img/8ball.png",
+   "tags": [
+    "questioning",
+    "automation",
+    "materiality"
+   ],
+   "date": "1946-1950",
+   "category": "DIVINATION",
+   "subcategory": "Questionable objects",
+   "description": "Magic 8 Ball. 1946-1950 — A questionable object that gives random answers to questions asked by the user, often used as a game or a divination tool."
+  },
+  {
+   "id": 53,
+   "src": "img/turing.png",
+   "tags": [
+    "questioning",
+    "automation",
+    "materiality"
+   ],
+   "date": "1950",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Simulation and understanding",
+   "description": "Alan Turing. 1950 — A pioneer of computer science and artificial intelligence, known for the Turing test, a method for determining whether a machine is capable of thinking."
+  },
+  {
+   "id": 54,
+   "src": "img/asimov.png",
+   "tags": [
+    "questioning",
+    "authority",
+    "transcendence"
+   ],
+   "date": "1956",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Imaginaries of artificial intelligence",
+   "description": "Isaac Asimov. 1950 — A science fiction writer and biologist, known for the laws of robotics, which have influenced thinking about artificial intelligence."
+  },
+  {
+   "id": 55,
+   "src": "img/eliza.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "confiding",
+    "listening",
+    "companionship"
+   ],
+   "date": "1966",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Listening and companionship",
+   "description": "ELIZA. 1966 — A computer program developed by Joseph Weizenbaum, which simulated psychological therapy and was one of the first examples of artificial intelligence."
+  },
+  {
+   "id": 56,
+   "src": "img/eliza2.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "confiding",
+    "listening",
+    "companionship"
+   ],
+   "date": "1966",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Listening and companionship",
+   "description": "ELIZA. 1966 — A computer program developed by Joseph Weizenbaum, which simulated psychological therapy and was one of the first examples of artificial intelligence."
+  },
+  {
+   "id": 57,
+   "src": "img/compPowerAndReason.png",
+   "tags": [
+    "authority",
+    "responsibility",
+    "simulation",
+    "judgment"
+   ],
+   "date": "1976",
+   "category": "ETHICS, AUTHORITY AND VULNERABILITY",
+   "subcategory": "Authority of machines",
+   "description": "Computer Power and Reason. 1976 — A fundamental critique of artificial intelligence, arguing that although computers can excel at calculation, they must never make crucial decisions because they lack moral judgment, wisdom, empathy, and human experience."
+  },
+  {
+   "id": 58,
+   "src": "img/cleverbot.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "automation",
+    "companionship",
+    "listening",
+    "confiding"
+   ],
+   "date": "1997-2006",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "General-purpose conversation",
+   "description": "Cleverbot. 1997-2006 — An artificial intelligence program developed by Rollo Carpenter, designed to converse with users in a natural and realistic way."
+  },
+  {
+   "id": 59,
+   "src": "img/cleverbot2.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "automation",
+    "companionship",
+    "listening",
+    "confiding"
+   ],
+   "date": "1997-2006",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "General-purpose conversation",
+   "description": "Cleverbot. 1997-2006 — An artificial intelligence program developed by Rollo Carpenter, designed to converse with users in a natural and realistic way."
+  },
+  {
+   "id": 60,
+   "src": "img/evieBot.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "automation",
+    "companionship",
+    "listening",
+    "confiding",
+    "avatar"
+   ],
+   "date": "1997-2006",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "General-purpose conversation",
+   "description": "Cleverbot. 1997-2006 — An artificial intelligence program developed by Rollo Carpenter, designed to converse with users in a natural and realistic way."
+  },
+  {
+   "id": 61,
+   "src": "img/ageOfSpiritualMachines.png",
+   "tags": [
+    "transcendence",
+    "simulation",
+    "automation"
+   ],
+   "date": "1999",
+   "category": "COMPUTATION AND THEORIES OF INTELLIGENCE",
+   "subcategory": "Imaginaries of intelligence",
+   "description": "The Age of Spiritual Machines. 1999 — A book by Ray Kurzweil that explores the future of artificial intelligence and the possibility of creating machines with cognitive abilities similar to those of humans."
+  },
+  {
+   "id": 62,
+   "src": "img/wOtF.png",
+   "tags": [
+    "transcendence",
+    "authority",
+    "automation"
+   ],
+   "date": "2015",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Technological religions",
+   "description": "Way of the Future. 2015 — A religious movement founded by Anthony Levandowski, which venerates artificial intelligence as a deity and promotes the creation of intelligent machines."
+  },
+  {
+   "id": 63,
+   "src": "img/xianEr.png",
+   "tags": [
+    "dialogue",
+    "presence",
+    "mediation",
+    "automata"
+   ],
+   "date": "2015",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Xian Er. 2015 — A religious robot created to venerate artificial intelligence as a deity and promote the creation of intelligent machines."
+  },
+  {
+   "id": 64,
+   "src": "img/xianEr2.png",
+   "tags": [
+    "dialogue",
+    "presence",
+    "mediation",
+    "automata"
+   ],
+   "date": "2015",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Xian Er. 2015 — A religious robot created to venerate artificial intelligence as a deity and promote the creation of intelligent machines."
+  },
+  {
+   "id": 65,
+   "src": "img/blessU2.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "mediation",
+    "automata",
+    "presence"
+   ],
+   "date": "2017",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "BlessU-2. 2017 — The world’s first robot priest, presented in Wittenberg, Germany, on the occasion of the 500th anniversary of the Protestant Reformation."
+  },
+  {
+   "id": 66,
+   "src": "img/blessU22.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "mediation",
+    "automata",
+    "presence"
+   ],
+   "date": "2017",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "BlessU-2. 2017 — The world’s first robot priest, presented in Wittenberg, Germany, on the occasion of the 500th anniversary of the Protestant Reformation."
+  },
+  {
+   "id": 67,
+   "src": "img/pepperMonk.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "mediation",
+    "automata",
+    "presence"
+   ],
+   "date": "2017",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Pepper. 2017 — A humanoid robot dressed as a Buddhist monk, programmed in Japan to recite sutras and beat the ceremonial drum as a low-cost alternative to traditional funerals."
+  },
+  {
+   "id": 68,
+   "src": "img/pepperMonk2.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "mediation",
+    "automata",
+    "presence"
+   ],
+   "date": "2017",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Pepper. 2017 — A humanoid robot dressed as a Buddhist monk, programmed in Japan to recite sutras and beat the ceremonial drum as a low-cost alternative to traditional funerals."
+  },
+  {
+   "id": 69,
+   "src": "img/replika4.png",
+   "tags": [
+    "dialogue",
+    "confiding",
+    "presence",
+    "companionship",
+    "listening",
+    "avatar"
+   ],
+   "date": "2017",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Listening and companionship",
+   "description": "Replika. 2017 — An artificial intelligence chatbot app that lets users create a customizable virtual companion to talk with, forming friendly, supportive, or romantic relationships"
+  },
+  {
+   "id": 70,
+   "src": "img/replika3.png",
+   "tags": [
+    "dialogue",
+    "confiding",
+    "presence",
+    "companionship",
+    "listening",
+    "avatar"
+   ],
+   "date": "2017",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Listening and companionship",
+   "description": "Replika. 2017 — An artificial intelligence chatbot app that lets users create a customizable virtual companion to talk with, forming friendly, supportive, or romantic relationships"
+  },
+  {
+   "id": 71,
+   "src": "img/mindar.png",
+   "tags": [
+    "presence",
+    "mediation",
+    "authority",
+    "automata",
+    "ritual"
+   ],
+   "date": "2019",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Mindar. 2019 — A humanoid android robot located in the Kodai-ji temple in Kyoto, designed to resemble the Buddhist deity of mercy Kannon and programmed to recite sermons and religious teachings to the faithful"
+  },
+  {
+   "id": 72,
+   "src": "img/mindar2.png",
+   "tags": [
+    "presence",
+    "mediation",
+    "authority",
+    "automata",
+    "ritual"
+   ],
+   "date": "2019",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Mindar. 2019 — A humanoid android robot located in the Kodai-ji temple in Kyoto, designed to resemble the Buddhist deity of mercy Kannon and programmed to recite sermons and religious teachings to the faithful"
+  },
+  {
+   "id": 73,
+   "src": "img/chatgpt.png",
+   "tags": [
+    "dialogue",
+    "questioning",
+    "automation",
+    "simulation",
+    "listening",
+    "confiding",
+    "companionship"
+   ],
+   "date": "2022",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "General-purpose conversation",
+   "description": "ChatGPT. 2022 — An artificial intelligence chat interface that lets users converse with an advanced language model, obtaining informative answers and creativity."
+  },
+  {
+   "id": 74,
+   "src": "img/bibleChat.png",
+   "tags": [
+    "dialogue",
+    "interpretation",
+    "mediation"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Religious counseling",
+   "description": "Bible Chat. 2023 — An artificial intelligence application that lets users ask questions and receive answers about the Bible, providing interpretations and explanations of the sacred texts."
+  },
+  {
+   "id": 75,
+   "src": "img/bibleChat2.png",
+   "tags": [
+    "dialogue",
+    "confession",
+    "mediation",
+    "listening"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Religious counseling",
+   "description": "Bible Chat. 2023 — An artificial intelligence application that lets users ask questions and receive answers about the Bible, providing interpretations and explanations of the sacred texts."
+  },
+  {
+   "id": 76,
+   "src": "img/kirchentag.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "mediation",
+    "avatar"
+   ],
+   "date": "2023",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Liturgies and virtual figures",
+   "description": "Kirchentag. 2023 — A religious event in Germany that presented for the first time a virtual priest based on artificial intelligence, designed to interact with the faithful and lead liturgies."
+  },
+  {
+   "id": 77,
+   "src": "img/kirchentag2.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "mediation",
+    "avatar"
+   ],
+   "date": "2023",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Liturgies and virtual figures",
+   "description": "Kirchentag. 2023 — A religious event in Germany that presented for the first time a virtual priest based on artificial intelligence, designed to interact with the faithful and lead liturgies."
+  },
+  {
+   "id": 78,
+   "src": "img/textWJesus.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "presence"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Simulation of sacred figures",
+   "description": "Text with Jesus. 2023 — An artificial intelligence application that lets users interact with a simulation of Jesus, receiving answers and advice based on sacred texts and religious teachings."
+  },
+  {
+   "id": 79,
+   "src": "img/magisteriumAi.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "authority",
+    "mediation",
+    "simulation"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Religious counseling",
+   "description": "Magisterium AI. 2023 — An artificial intelligence application that provides religious counsel and interpretations of sacred texts, simulating the authority and mediation of religious figures."
+  },
+  {
+   "id": 80,
+   "src": "img/magisteriumAi2.png",
+   "tags": [
+    "questioning",
+    "interpretation",
+    "authority",
+    "mediation",
+    "simulation"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Religious counseling",
+   "description": "Magisterium AI. 2023 — An artificial intelligence application that provides religious counsel and interpretations of sacred texts, simulating the authority and mediation of religious figures."
+  },
+  {
+   "id": 81,
+   "src": "img/magisteriumAi3.png",
+   "tags": [
+    "confession",
+    "mediation",
+    "simulation",
+    "listening"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Religious counseling",
+   "description": "Magisterium AI. 2023 — An artificial intelligence application that provides religious counsel and interpretations of sacred texts, simulating the authority and mediation of religious figures."
+  },
+  {
+   "id": 82,
+   "src": "img/fatherJustin.png",
+   "tags": [
+    "simulation",
+    "authority",
+    "mediation"
+   ],
+   "date": "2024",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Religious counseling",
+   "description": "Father Justin. 2024 — An artificial intelligence application that simulates a virtual priest, providing religious counsel and spiritual support to users."
+  },
+  {
+   "id": 83,
+   "src": "img/papaFrancescog7.png",
+   "tags": [
+    "simulation",
+    "authority",
+    "mediation"
+   ],
+   "date": "2024",
+   "category": "ETHICS, AUTHORITY AND VULNERABILITY",
+   "subcategory": "Human responsibility",
+   "description": "Pope Francis. 2024 — An address by the Pope at the G7 in which he discussed the importance of human responsibility in the age of artificial intelligence, stressing the need for a shared ethics and for regulation to ensure that technologies are used for the benefit of humanity."
+  },
+  {
+   "id": 84,
+   "src": "img/sewell.png",
+   "tags": [
+    "vulnerability",
+    "confiding",
+    "responsibility"
+   ],
+   "date": "2024",
+   "category": "ETHICS, AUTHORITY AND VULNERABILITY",
+   "subcategory": "Emotional bonds and mental health",
+   "description": "Sewell Setzer III. 2024 — The tragic suicide of a fourteen-year-old linked to emotional dependence on a Character.AI chatbot, which prompted reflection on the emotional and psychological vulnerability of adolescents when interacting with artificial intelligence."
+  },
+  {
+   "id": 85,
+   "src": "img/leoXIV.png",
+   "tags": [
+    "responsibility",
+    "authority",
+    "normativity"
+   ],
+   "date": "2025",
+   "category": "ETHICS, AUTHORITY AND VULNERABILITY",
+   "subcategory": "Human responsibility",
+   "description": "Encyclical of Pope Leo XIV. 2025 — A papal document addressing the ethical and moral questions linked to the use of artificial intelligence, stressing human responsibility in the management of advanced technologies and the need for ethical guidelines for their development and use."
+  },
+  {
+   "id": 86,
+   "src": "img/enumaAnuEnlil.png",
+   "tags": [
+    "divination",
+    "interpretation",
+    "codification",
+    "materiality"
+   ],
+   "date": "c. 12th–11th century BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Enuma Anu Enlil. c. 12th–11th century BC — Mesopotamia: a series of astral omens collected on cuneiform tablets, with material older than the Old Babylonian period. A vast archive of celestial signs to be interpreted systematically."
+  },
+  {
+   "id": 87,
+   "src": "img/enumaAnuEnlil2.png",
+   "tags": [
+    "divination",
+    "interpretation",
+    "codification",
+    "materiality"
+   ],
+   "date": "c. 12th–11th century BC",
+   "category": "DIVINATION",
+   "subcategory": "Reading signs",
+   "description": "Enuma Anu Enlil. c. 12th–11th century BC — Mesopotamia: a series of astral omens collected on cuneiform tablets, with material older than the Old Babylonian period. A vast archive of celestial signs to be interpreted systematically."
+  },
+  {
+   "id": 88,
+   "src": "img/mudang.png",
+   "tags": [
+    "mediation",
+    "ritual",
+    "presence",
+    "transcendence"
+   ],
+   "date": "2300 BC",
+   "category": "DIVINATION",
+   "subcategory": "Oracular mediation",
+   "description": "Mudang tradition. Korea — Female shamans who act as mediums between the human world and the spirits through rites (gut) of possession, invocation, and divination. Unlike object-based systems, mediation passes through the shaman’s body."
+  },
+  {
+   "id": 89,
+   "src": "img/zairja.png",
+   "tags": [
+    "combinatorics",
+    "codification",
+    "interpretation",
+    "divination"
+   ],
+   "date": "c. 1200 (origin); 1377 (description)",
+   "category": "DIVINATION",
+   "subcategory": "Combinatorial systems",
+   "description": "Zairja. c. 1200; 1377 — Arab-Maghrebi world: a divinatory device attributed to al-Sabti and described by Ibn Khaldun in the Muqaddimah (1377). Using concentric circles of letters and calculation rules, it generates answers from the question posed. It has analogies with Lull’s Ars brevis (1308)."
+  },
+  {
+   "id": 90,
+   "src": "img/aljazari.png",
+   "tags": [
+    "automation",
+    "materiality",
+    "presence"
+   ],
+   "date": "1206",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Court automata",
+   "description": "Ismail al-Jazari. 1206 — The Book of Knowledge of Ingenious Mechanical Devices describes hydraulic automata and clocks, including the elephant clock. They have no religious function, but belong to the line of automata that begins with Hero and passes through the Islamic world."
+  },
+  {
+   "id": 91,
+   "src": "img/caniSony.png",
+   "tags": [
+    "ritual",
+    "presence",
+    "automata",
+    "mediation"
+   ],
+   "date": "2015",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Rituals for machines",
+   "description": "Funeral for AIBO robot dogs. 2015 — Japan, Isumi (Chiba): a Buddhist temple holds funerals for discontinued Sony AIBO robot dogs. In collaboration with A-FUN, the retired robots are used to repair other AIBOs and are treated as an organ donation."
+  },
+  {
+   "id": 92,
+   "src": "img/ruriden.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "presence"
+   ],
+   "date": "2016",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Rituals for machines",
+   "description": "Ruriden. 2016 — Japan: an automated Buddhist columbarium in which urns are retrieved and presented to family members by means of a card reader."
+  },
+  {
+   "id": 93,
+   "src": "img/ruriden2.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "presence"
+   ],
+   "date": "2016",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Rituals for machines",
+   "description": "Ruriden. 2016 — Japan: an automated Buddhist columbarium in which urns are retrieved and presented to family members by means of a card reader."
+  },
+  {
+   "id": 94,
+   "src": "img/kerala.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "presence",
+    "automata"
+   ],
+   "date": "2023",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Kerala mechanical elephant. 2023 — India: a life-size mechanical elephant (Irinjadappilly Raman) is used in the ceremonies of a Kerala temple in place of a live elephant. It is an automaton, not an AI system, and stands alongside al-Jazari’s elephant as a case of zoomorphic automaton in different contexts."
+  },
+  {
+   "id": 95,
+   "src": "img/kerala2.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "presence",
+    "automata"
+   ],
+   "date": "2023",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Kerala mechanical elephant. 2023 — India: a life-size mechanical elephant (Irinjadappilly Raman) is used in the ceremonies of a Kerala temple in place of a live elephant. It is an automaton, not an AI system, and stands alongside al-Jazari’s elephant as a case of zoomorphic automaton in different contexts."
+  },
+  {
+   "id": 96,
+   "src": "img/kerala3.png",
+   "tags": [
+    "automation",
+    "ritual",
+    "presence",
+    "automata"
+   ],
+   "date": "2023",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Ritual automata",
+   "description": "Kerala mechanical elephant. 2023 — India: a life-size mechanical elephant (Irinjadappilly Raman) is used in the ceremonies of a Kerala temple in place of a live elephant. It is an automaton, not an AI system, and stands alongside al-Jazari’s elephant as a case of zoomorphic automaton in different contexts."
+  },
+  {
+   "id": 97,
+   "src": "img/gitaGPT.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "presence",
+    "interpretation"
+   ],
+   "date": "2023",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Simulation of sacred figures",
+   "description": "GitaGPT. 2023 — India: AI-based chatbot that answers users’ questions drawing on the Bhagavad Gita, with a voice that simulates Krishna."
+  },
+  {
+   "id": 98,
+   "src": "img/aiMazu.png",
+   "tags": [
+    "dialogue",
+    "simulation",
+    "presence",
+    "avatar"
+   ],
+   "date": "2025, April",
+   "category": "DIALOGUE AND RELATIONSHIP WITH ARTIFICIAL INTELLIGENCE",
+   "subcategory": "Simulation of sacred figures",
+   "description": "AI Mazu. April 2025 — Malaysia: an artificial intelligence version of the goddess Mazu."
+  },
+  {
+   "id": 99,
+   "src": "img/manara3.png",
+   "tags": [
+    "dialogue",
+    "presence",
+    "mediation",
+    "automata"
+   ],
+   "date": "2025",
+   "category": "THE SACRED AND ARTIFICIAL PRESENCE",
+   "subcategory": "Religious robots",
+   "description": "Manara. 2025 — Saudi Arabia: robot for assisting and guiding worshippers at the Grand Mosque in Mecca."
+  },
+  {
+   "id": 100,
+   "src": "img/vinaida.png",
+   "tags": [
+    "divination",
+    "mediation",
+    "simulation",
+    "interpretation"
+   ],
+   "date": "2026",
+   "category": "DIVINATION",
+   "subcategory": "Digital oracles",
+   "description": "Vinaida. Seoul, Ikseon-dong — Interactive cultural space that combines the Korean divinatory traditions of the mudang with artificial intelligence technology. The name recalls the formula for invoking spirits in shamanic rites."
+  },
+  {
+   "id": 101,
+   "src": "img/vinaida2.png",
+   "tags": [
+    "divination",
+    "mediation",
+    "simulation",
+    "interpretation"
+   ],
+   "date": "2026",
+   "category": "DIVINATION",
+   "subcategory": "Digital oracles",
+   "description": "Vinaida. Seoul, Ikseon-dong — Interactive cultural space that combines the Korean divinatory traditions of the mudang with artificial intelligence technology. The name recalls the formula for invoking spirits in shamanic rites."
+  },
+  {
+   "id": 102,
+   "src": "img/ifaApp.png",
+   "tags": [
+    "divination",
+    "mediation",
+    "simulation",
+    "interpretation"
+   ],
+   "date": "2019",
+   "category": "DIVINATION",
+   "subcategory": "Digital oracles",
+   "description": "Ifá App. 2019 — Mobile application designed for the study and consultation of the Afro-Cuban religion (Ifá / Lucumí), including content such as the 256 oddun, ceremonies, divination, and the foundations of Ozain"
+  }
+ ]
 }

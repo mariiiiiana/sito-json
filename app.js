@@ -5,29 +5,27 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 let D,items,byId,edges,allTags;
 
 // La configurazione grafica appartiene al sito, non al file dei dati.
-const config={title:'God in the Machine',subtitle:'una ricerca per connessioni',
-  landingWords:['God in the','Machine'],overlays:[]};
+const config={title:'God in the Machine',  landingWords:['God in the','Machine'],overlays:[]};
 async function load(){
   if(location.protocol==='file:')return JSON.parse($('#data').textContent);
   const response=await fetch('data.json');
-  if(!response.ok)throw new Error(`Impossibile caricare data.json (${response.status})`);
+  if(!response.ok)throw new Error(`Unable to load data.json (${response.status})`);
   const data=await response.json();
-  if(!Array.isArray(data.items)||!data.items.length)throw new Error('data.json deve contenere items con almeno un elemento.');
+  if(!Array.isArray(data.items)||!data.items.length)throw new Error('data.json must contain an items array with at least one item.');
   return data;
 }
 function titleOf(it){
-  return (it.description||'').split(/\.\s/)[0]||it.subcategory||it.category||`Elemento ${it.id}`;
+  return (it.description||'').split(/\.\s/)[0]||it.subcategory||it.category||`Item ${it.id}`;
 }
-const dateOf=it=>it.date||'Data non indicata';
+const dateOf=it=>it.date||'Date not specified';
 // Serve solo al posizionamento sulla timeline: la data visualizzata resta originale.
 function yearOf(it){
-  const value=String(it.date||'').trim();
-  const bc=/a\.\s*c\./i.test(value);
-  const century=value.match(/^([IVXLCDM]+)(?:[–-]([IVXLCDM]+))?\s+sec/i);
+  const value=String(it.date||'').trim().replace(/^c\.\s*/i,'');
+  const bc=/\bBC\b/i.test(value);
+  const century=value.match(/^(\d+)(?:st|nd|rd|th)(?:\s*[–-]\s*(\d+)(?:st|nd|rd|th))?\s+century/i);
   if(century){
-    const roman=s=>{const n={I:1,V:5,X:10,L:50,C:100,D:500,M:1000};return [...s].reduce((v,c,i)=>v+(n[c]<n[s[i+1]]?-n[c]:n[c]),0)};
-    const c=(roman(century[1])+(century[2]?roman(century[2]):roman(century[1])))/2;
-    return (bc?-1:1)*(c*100-50);
+    const a=Number(century[1]),b=century[2]?Number(century[2]):a;
+    return (bc?-1:1)*((a+b)/2*100-50);
   }
   const match=value.match(/^-?\d{1,4}(?:[–-]\d{1,4})?/);
   if(!match)return null;
@@ -40,7 +38,7 @@ function yearOf(it){
 function imgOf(it){
   if(it.src)return it.src;
   const n=String(items.indexOf(it)+1).padStart(2,'0');
-  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290"><rect width="400" height="290" fill="#ebebeb"/><path d="M0 0H400V290H0Z" fill="none" stroke="#b8b8b8" stroke-width="2"/><path d="M0 0L400 290M400 0L0 290" stroke="#c5c5c5" stroke-width="1"/><g fill="#777" font-family="Helvetica,Arial,sans-serif" text-anchor="middle"><text x="200" y="137" font-size="19" letter-spacing="3">IMMAGINE ${n}</text><text x="200" y="162" font-size="11">SEGNAPOSTO</text></g></svg>`;
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290"><rect width="400" height="290" fill="#ebebeb"/><path d="M0 0H400V290H0Z" fill="none" stroke="#b8b8b8" stroke-width="2"/><path d="M0 0L400 290M400 0L0 290" stroke="#c5c5c5" stroke-width="1"/><g fill="#777" font-family="Helvetica,Arial,sans-serif" text-anchor="middle"><text x="200" y="137" font-size="19" letter-spacing="3">IMAGE ${n}</text><text x="200" y="162" font-size="11">PLACEHOLDER</text></g></svg>`;
   return 'data:image/svg+xml,'+encodeURIComponent(svg);
 }
 function rel(a,b){
@@ -54,26 +52,26 @@ function neighbors(id){
     return {it,...e,...rel(byId[id],it)};
   }).sort((x,y)=>y.w-x.w);
 }
-const yearTxt=y=>y<0?Math.abs(y)+' a.C.':String(y);
+const yearTxt=y=>y<0?Math.abs(y)+' BC':String(y);
 
 /* ---------- pannello ---------- */
 function openPanel(id,go){
   const it=byId[id],p=$('#panel');
-  p.innerHTML=`<button class="x" aria-label="Chiudi">×</button>
+  p.innerHTML=`<button class="x" aria-label="Close">×</button>
     <img class="big" src="${esc(imgOf(it))}" alt="">
     <h2>${esc(titleOf(it))}</h2><div class="yr2">${esc(dateOf(it))}</div>
     <p>${esc([it.category,it.subcategory].filter(Boolean).join(" · "))}</p>
     <p>${esc(it.description)}</p>
-    <h3>Tag</h3><div class="chips">${it.tags.map(t=>`<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+    <h3>Tags</h3><div class="chips">${it.tags.map(t=>`<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
   p.classList.add('on');
-  $('#esplora').classList.toggle('with-panel',location.hash.startsWith('#/esplora'));
+  $('#explore').classList.toggle('with-panel',location.hash.startsWith('#/explore'));
   $('#timeline').classList.toggle('with-panel',location.hash.startsWith('#/timeline'));
   $('.x',p).onclick=()=>{closePanel();go(null)};
-  $$('.chip',p).forEach(b=>b.onclick=()=>{location.hash='#/esplora';setTimeout(()=>setTag(b.dataset.t),30)});
+  $$('.chip',p).forEach(b=>b.onclick=()=>{location.hash='#/explore';setTimeout(()=>setTag(b.dataset.t),30)});
 }
 function closePanel(){
   $('#panel').classList.remove('on');
-  $('#esplora').classList.remove('with-panel');
+  $('#explore').classList.remove('with-panel');
   $('#timeline').classList.remove('with-panel');
 }
 
@@ -212,12 +210,12 @@ function buildLanding(){
     g.style.top=(pos[1]+extra*15)+'%';
     g.style.width=pos[2]+'%';
     g.style.setProperty('--ratio',String(pos[3]/pos[2]));
-    const im=new Image(); im.src=imgOf(it);im.alt=it.src?titleOf(it):`Segnaposto per ${titleOf(it)}`;
+    const im=new Image(); im.src=imgOf(it);im.alt=it.src?titleOf(it):`Placeholder for ${titleOf(it)}`;
     im.loading=i>11?'lazy':'eager';
     g.append(im,el('figcaption','',esc(titleOf(it))));
     g.dataset.id=it.id;g.tabIndex=0;g.setAttribute('role','link');
-    g.setAttribute('aria-label',`Apri ${titleOf(it)}`);
-    g.onclick=()=>location.hash='#/esplora/'+it.id;
+    g.setAttribute('aria-label',`Open ${titleOf(it)}`);
+    g.onclick=()=>location.hash='#/explore/'+it.id;
     g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.click()}};
     f.append(g);
   });
@@ -305,7 +303,7 @@ const candidates = edges.map(e => {
 $('#up').onclick=()=>scrollTo({top:0,behavior:'smooth'});
 $('#again').onclick=()=>{seed++;const n=seed%positions.length;const moved=positions.splice(0,n);positions.push(...moved);buildLanding();};
 
-/* ---------- esplora ---------- */
+/* ---------- explore ---------- */
 const X={nodes:[],focus:null,tags:new Set(),ready:false,raf:0,px:0,py:0,W:0,H:0,WW:0,HH:0,drag:null,moved:false};
 // Rete alleggerita: ogni elemento mantiene visibili solo i suoi KEEP collegamenti più forti.
 // In focus si mostrano al massimo RING connessioni (le più forti); l'elenco completo resta nel pannello.
@@ -327,7 +325,7 @@ function pruneEdges(){
 }
 function initExplore(){
   const st=$('#stage'),W=st.clientWidth,H=st.clientHeight;
-  // La mappa è più grande della finestra: si esplora trascinandola (grab) o con la rotella/trackpad.
+  // La mappa è più grande della finestra: si explore trascinandola (grab) o con la rotella/trackpad.
   const WW=Math.round(W*1.6),HH=Math.round(H*1.6);
   let wd=$('#world');if(!wd){wd=el('div');wd.id='world';st.append(wd);wd.append($('#edges'))}
   wd.style.width=WW+'px';wd.style.height=HH+'px';
@@ -343,7 +341,7 @@ function initExplore(){
     const s=Math.round(base*(.85+.35*(deg[it.id]||0)/maxDeg));
     const b=el('button','n');b.innerHTML=`<img src="${esc(imgOf(it))}" alt="" draggable="false">`;
     b.style.width=s+'px';b.style.height=s*.75+'px';b.setAttribute('aria-label',titleOf(it));
-    b.onclick=ev=>{ev.stopPropagation();location.hash='#/esplora/'+it.id};
+    b.onclick=ev=>{ev.stopPropagation();location.hash='#/explore/'+it.id};
     wd.append(b);
     return {id:it.id,el:b,s,k:1,ck:1,x:WW/2+Math.cos(i*2.4)*WW/3,y:HH/2+Math.sin(i*2.4)*HH/3,vx:0,vy:0};
   });
@@ -404,7 +402,7 @@ function layoutFocus(){
 function loop(){
   cancelAnimationFrame(X.raf);
   const step=()=>{
-    if(!$('#esplora').classList.contains('on'))return;
+    if(!$('#explore').classList.contains('on'))return;
     let moving=false,any=false;
     X.nodes.forEach(n=>{
       const dx=n.tx-n.cx,dy=n.ty-n.cy,dk=n.k-n.ck;
@@ -433,9 +431,9 @@ function setTag(t){X.tags=new Set(t?[t]:[]);X.focus=null;closePanel();if(X.ready
 function setFocus(id){
   X.focus=id||null;if(id)X.tags.clear();
   if(X.ready)layoutFocus();
-  id?openPanel(id,g=>location.hash=g?'#/esplora/'+g:'#/esplora'):closePanel();
+  id?openPanel(id,g=>location.hash=g?'#/explore/'+g:'#/explore'):closePanel();
 }
-$('#stage').onclick=()=>{if(X.focus&&!X.moved)location.hash='#/esplora'};
+$('#stage').onclick=()=>{if(X.focus&&!X.moved)location.hash='#/explore'};
 function setPan(x,y){
   if(!X.world)return;
   X.px=Math.max(Math.min(0,X.W-X.WW),Math.min(0,x));
@@ -517,7 +515,7 @@ function buildTimeline(){
   const m=$('#mini');m.innerHTML='<b></b>';
   arr.forEach(o=>{const i=el('i');i.style.left=(o.s/T.total*100)+'%';m.append(i)});
   const counts={};items.forEach(i=>{counts[i.category]=(counts[i.category]||0)+1});
-  $('#cats').innerHTML=`<button data-c="">tutti<sup>${items.length}</sup></button>`+
+  $('#cats').innerHTML=`<button data-c="">all<sup>${items.length}</sup></button>`+
     Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<button data-c="${esc(c)}">${esc(c)}<sup>${n}</sup></button>`).join('');
   T.W=0;T.width=T.total;
   const wasBuilt=T.built;T.built=true;
@@ -610,6 +608,14 @@ $('#scroller').addEventListener('scroll',hideTip);
 $('#cats').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   T.cat=b.dataset.c&&b.dataset.c!==T.cat?b.dataset.c:null;markTimeline();
+  // Con una categoria attiva, la timeline scatta al primo risultato di quella categoria.
+  if(T.cat){
+    const first=T.arr.find(o=>o.it.category===T.cat);
+    if(first){
+      if(T.sel)location.hash='#/timeline';
+      $('#scroller').scrollTo({left:first.s,behavior:'smooth'});
+    }
+  }
 });
 function placeInfo(){
   const info=$('#info'),H=$('#scroller').clientHeight;if(!info)return;
@@ -618,13 +624,13 @@ function placeInfo(){
 }
 function fillInfo(id){
   const it=byId[id],info=$('#info');if(!info||!it)return;
-  info.innerHTML=`<button class="ix" aria-label="Chiudi">×</button>
+  info.innerHTML=`<button class="ix" aria-label="Close">×</button>
     <h2>${esc(titleOf(it))}</h2><div class="idate">${esc(dateOf(it))}</div>
     <p>${esc(it.description)}</p>
     <div class="chips">${it.tags.map(t=>`<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
   placeInfo();
   $('.ix',info).onclick=()=>location.hash='#/timeline';
-  $$('.chip',info).forEach(b=>b.onclick=()=>{location.hash='#/esplora';setTimeout(()=>setTag(b.dataset.t),30)});
+  $$('.chip',info).forEach(b=>b.onclick=()=>{location.hash='#/explore';setTimeout(()=>setTag(b.dataset.t),30)});
   info.classList.remove('on');void info.offsetWidth;info.classList.add('on');
 }
 function setSel(id){
@@ -662,13 +668,13 @@ $('#mini').onclick=e=>{
 function route(){
   const [,pg='',requestedId]=location.hash.slice(1).split('/');
   const id=Object.hasOwn(byId,requestedId)?requestedId:undefined;
-  const page=['esplora','timeline'].includes(pg)?pg:'landing';
+  const page=['explore','timeline'].includes(pg)?pg:'landing';
   $$('.page').forEach(p=>p.classList.toggle('on',p.id===page));
   $$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===page));
-  if(page!=='esplora'&&page!=='timeline')closePanel();
-  $('#esplora').classList.toggle('with-panel',page==='esplora'&&!!id);
+  if(page!=='explore'&&page!=='timeline')closePanel();
+  $('#explore').classList.toggle('with-panel',page==='explore'&&!!id);
   $('#timeline').classList.remove('with-panel');
-  if(page==='esplora'){if(!X.ready)initExplore();else loop();setFocus(id)}
+  if(page==='explore'){if(!X.ready)initExplore();else loop();setFocus(id)}
   if(page==='timeline'){if(!T.built)buildTimeline();else startTL();setSel(id)}
   document.body.classList.toggle('landing',page==='landing');
   if(page==='landing'){drawLines();parallax()}
@@ -684,10 +690,10 @@ addEventListener('hashchange',route);
   for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++){
     const r=rel(items[i],items[j]);if(r.w>0)edges.push({a:items[i].id,b:items[j].id,w:r.w});
   }
-  $('#t1').textContent=config.title;$('#t2').textContent=config.subtitle;document.title=config.title;
+  $('#t1').textContent=config.title;document.title=config.title;
   buildLanding();route();
 })().catch(error=>{
   console.error(error);
   $('#landing').classList.add('on');
-  $('#flow').textContent='Errore nel caricamento dei dati: '+error.message;
+  $('#flow').textContent='Error loading data: '+error.message;
 });
