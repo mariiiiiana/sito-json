@@ -300,7 +300,6 @@ const candidates = edges.map(e => {
     count++;
   }
 }
-$('#up').onclick=()=>scrollTo({top:0,behavior:'smooth'});
 $('#again').onclick=()=>{seed++;const n=seed%positions.length;const moved=positions.splice(0,n);positions.push(...moved);buildLanding();};
 
 /* ---------- explore ---------- */
@@ -470,6 +469,8 @@ function setPan(x,y){
 /* ---------- timeline: nastro isometrico di piani equidistanti ---------- */
 /* Tutte le immagini stanno su un'unica diagonale (basso-sinistra → alto-destra).
    Scorrendo, l'intero nastro scivola lungo la diagonale, con inerzia. */
+// Categorie non mostrate nell'elenco dei filtri della timeline.
+const HIDDEN_CATS=['ETHICS, AUTHORITY AND VULNERABILITY'];
 const T={sel:null,cat:null,built:false,arr:[],cur:0,raf:0,W:0,t:0,selIdx:-1,selAt:0};
 let STEP=200;             // distanza (px di scroll = px orizzontali) tra due immagini: calcolata in base alla grandezza dei piani
 const SK=20,SX=.72;       // inclinazione e compressione dei piani
@@ -516,7 +517,7 @@ function buildTimeline(){
   arr.forEach(o=>{const i=el('i');i.style.left=(o.s/T.total*100)+'%';m.append(i)});
   const counts={};items.forEach(i=>{counts[i.category]=(counts[i.category]||0)+1});
   $('#cats').innerHTML=`<button data-c="">all<sup>${items.length}</sup></button>`+
-    Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<button data-c="${esc(c)}">${esc(c)}<sup>${n}</sup></button>`).join('');
+    Object.entries(counts).filter(([c])=>!HIDDEN_CATS.includes(c)).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<button data-c="${esc(c)}">${esc(c)}<sup>${n}</sup></button>`).join('');
   T.W=0;T.width=T.total;
   const wasBuilt=T.built;T.built=true;
   fitTrack();

@@ -138,9 +138,6 @@
    "src": "img/alochana.png",
    "tags": [
     "confession",
-    "atonement",
-    "guilt and purification",
-    "intimacy and listening",
     "ritual"
    ],
    "date": "6th–4th century BC",
@@ -153,9 +150,6 @@
    "src": "img/alochana2.png",
    "tags": [
     "confession",
-    "atonement",
-    "guilt and purification",
-    "intimacy and listening",
     "ritual"
    ],
    "date": "6th–4th century BC",
@@ -194,7 +188,6 @@
    "src": "img/fegatoPiacenza.png",
    "tags": [
     "divination",
-    "signs and ritual objects",
     "materiality",
     "codification",
     "interpretation"
@@ -209,7 +202,6 @@
    "src": "img/ifa.png",
    "tags": [
     "divination",
-    "signs and ritual objects",
     "combinatorics",
     "interpretation",
     "mediation"
@@ -224,7 +216,6 @@
    "src": "img/ifa2.png",
    "tags": [
     "divination",
-    "signs and ritual objects",
     "combinatorics",
     "interpretation",
     "mediation"
@@ -239,7 +230,6 @@
    "src": "img/ifa3.png",
    "tags": [
     "divination",
-    "signs and ritual objects",
     "combinatorics",
     "interpretation",
     "mediation"
@@ -254,7 +244,6 @@
    "src": "img/ifa4.png",
    "tags": [
     "divination",
-    "signs and ritual objects",
     "combinatorics",
     "interpretation",
     "mediation"
@@ -295,7 +284,6 @@
    "src": "img/steleConfessione.png",
    "tags": [
     "interiority",
-    "normativity",
     "materiality"
    ],
    "date": "1st century AD",
@@ -308,7 +296,6 @@
    "src": "img/steleConfessione2.png",
    "tags": [
     "interiority",
-    "normativity",
     "materiality"
    ],
    "date": "1st century AD",
@@ -334,9 +321,6 @@
    "src": "img/libroPenitenziale.png",
    "tags": [
     "confession",
-    "atonement",
-    "guilt and purification",
-    "intimacy and listening",
     "ritual",
     "codification",
     "interiority"
@@ -351,9 +335,6 @@
    "src": "img/libroPenitenziale2.png",
    "tags": [
     "confession",
-    "atonement",
-    "guilt and purification",
-    "intimacy and listening",
     "ritual",
     "codification",
     "interiority"
@@ -769,9 +750,7 @@
    "src": "img/compPowerAndReason.png",
    "tags": [
     "authority",
-    "responsibility",
-    "simulation",
-    "judgment"
+    "simulation"
    ],
    "date": "1976",
    "category": "ETHICS, AUTHORITY AND VULNERABILITY",
@@ -1162,9 +1141,7 @@
    "id": 84,
    "src": "img/sewell.png",
    "tags": [
-    "vulnerability",
-    "confiding",
-    "responsibility"
+    "confiding"
    ],
    "date": "2024",
    "category": "ETHICS, AUTHORITY AND VULNERABILITY",
@@ -1175,9 +1152,7 @@
    "id": 85,
    "src": "img/leoXIV.png",
    "tags": [
-    "responsibility",
-    "authority",
-    "normativity"
+    "authority"
    ],
    "date": "2025",
    "category": "ETHICS, AUTHORITY AND VULNERABILITY",

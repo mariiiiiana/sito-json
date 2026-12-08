@@ -303,3 +303,20 @@ body.landing .fab{display:block}
 #panel{padding-top:52px}
 .x{z-index:2;top:8px;line-height:1;width:34px;height:34px}
 button,input{font-family:inherit}
+
+/* Home non scrollabile: stesso layout di prima, bloccato alla finestra. */
+#landing{position:fixed;inset:0;overflow:hidden}
+#again{bottom:22px}
+
+
+/* ===== ABC Favorit Mono: date e numeri ===== */
+:root{--mono:"ABC Favorit Mono","SFMono-Regular",Menlo,Consolas,monospace}
+#hud,#rstrip .l,#panel .yr2,#info .idate,#tip em,.c em,#cats button sup{font-family:var(--mono)}
+
+
+/* ===== Tutto il sito in ABC Favorit Mono ===== */
+:root{--font:var(--mono)}
+
+
+/* Titolo: spazio tra le parole ridotto */
+.collage-word{word-spacing:-.35em}
